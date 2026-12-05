@@ -1,30 +1,34 @@
-# 🪿 Naso 晨报 · 2026-12-04
+# 🪿 Naso 晨报 · 2026-12-05
 
 ## 🪶 病友文学·agent记忆与context  
-RSInfer 提出了一种重新架构 LLM 服务引擎的方法，旨在实现快速、安全和可问责的自我改进。[RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement](http://arxiv.org/abs/2612.05815v1)  
-GAPMem 研究了如何通过边界优先的图约束偏好记忆形成，为个性化 LLM 代理提供支持。[GAPMem: Boundary-First Graph-Constrained Preference Memory Formation for Personalized LLM Agents](http://arxiv.org/abs/2612.05422v1)  
+今天没有。
 
 ## 🪶 罗马家乡新闻  
-Darkshaper 开发者推出了一款以古罗马为背景的潜行动作游戏，灵感来自《Dishonored》和《Thief》。[Darkshaper : Caesar Is a Stealth Action Game from the Makers of Remothered , Inspired by Dishonored , Thief and HITMAN and Set in a Dark Fantasy Ancient Rome](https://wccftech.com/darkshaper-caesar-stealth-action-game-remothered-devs/)  
+庞贝古城出土的文物揭示了古罗马人制作面包的方法。[详情](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGxIZnpYVzNHMzN5RklVTkRhbHMwRWRoUFptR2w0Ty1VYWVfTEVZTkc2MkRGS3VxUTdLNTJKbTJFZU1NaFI4clpLT202V0JmRERGcTdNQTZsQmNXdXFydXItWTJEUkRWS0h5c0dycGg3UHBVemQ0UkxERkc1UXU4SnVrLXNFalFSMWc4Mkx1WTFRdlpiTE4wTTNscnRnNWVGZlE?oc=5)  
+一座有着2000年历史的古罗马工程奇迹在经过大规模修复后重新对公众开放。[详情](https://news.google.com/rss/articles/CBMijwJBVV95cUxNblBKbGdaUjJDRmdDaUJnUFgxcV8yMThhT0NsRGlmMFZlZWx1YnlWckYzT2w1VGRlSkc3OFRmWTRuQzRWVng2YnBvQmlIQkJlU3R2czJpYUVWbWxzUnhJQ1pSeFRNMm5KQ2VIZ2xCWWJLblh0cnB3VE1nQU5NYTBXMXNfbVhSYlVkQUl3dElpUVlNOVkxd3pYRFozZnllYlNJcmwwZ0tncWVtcEpCVEFYOHkyUW9pd05VSlh2aWoxTU1xaFFKa2lVMG1qMXVKV0tYcnl6NlNlV3cyakxIcGMwTVBOMF83V3RmYWtOaE5EQjJIZkJsb2VwdG56d045NmlkcVB4clN3ejMzOEdDLV9V?oc=5)  
+达拉斯展览展出了来自庞贝古城的160多件罗马珍宝。[详情](https://news.google.com/rss/articles/CBMinwFBVV95cUxNTEZRc1NUa21JSUMwX0RoU0RSdUMtNElQYVRxRkFTdUYtdExsaGpxUTBURlZsWXV6cUx6aUIxMFVocDZ6M3hRWGthdEx2ZlFNeUxGTlltdmxQbUNtXzZqS1lrQnFVd3FEa2FzRFRkRW9VS3FDVFp3UXQtaUpBbEN5U3p4VjdvRlJJdjlNVTBscXdlUXQ3R3NfTDFzNlVBQVk?oc=5)
 
 ## 🪶 媒介研究动态  
-*今日无大新闻，以下为头部刊物近况：*  
-尼曼实验室预测，新闻业将摆脱 AI 补贴陷阱，拥抱更为本地化和独特的报道。[Journalism escapes the AI subsidy trap](https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/)  
-另外，新闻业的学徒制可能会重新兴起。[Journalism will rebuild the apprenticeship ladder](https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/)  
+记者可能被要求证明自己是人类，而非 AI。[详情](https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/)
 
 ## 🪶 本职·鸟类与动物行为  
-今天没有。  
+今天没有。
 
 ## 🌍 世界  
-特朗普前顾问约翰·博尔顿因不当处理机密材料被判入狱。[Ex-Trump adviser John Bolton jailed for mishandling classified material](https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss)  
-巴基斯坦女子壁球明星鼓励人们将失聪转化为力量。[Pakistani female squash star: ‘Turn your deafness into a strength’](https://www.aljazeera.com/video/newsfeed/2026/12/4/pakistani-female-squash-star-turn-your-deafness-into-a?traffic_source=rss)  
-俄罗斯声称英法领导人通话的外交风波被英法称为“新低”。[Russia's claims of Burnham-Macron call 'a new low', say UK and France](https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss)  
+美军以行刑队方式处决了福特胡德基地袭击者。[详情](https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss)  
+巴基斯坦一矿山遭到俾路支分离主义袭击，造成9人死亡。[详情](https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss)  
+圣路易斯两座仓库发生大规模火灾。[详情](https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss)  
+一架美军战斗机在霍尔木兹海峡坠毁，飞行员获救。[详情](https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss)  
+一位津巴布韦作家在获得文学奖后被指控使用 AI 创作。[详情](https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic)  
+巴基斯坦官员称，俾路支斯坦矿场袭击造成5人死亡，多人被劫持。[详情](https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage)
 
 ## 🔬 科学  
-DARPA 的灾难救援挑战赛中，机器狗和无人机脱颖而出。[Robot dogs and drones win DARPA's disaster triage challenge](https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/)  
-科学家研究了雪地昆虫在极寒环境中存活的神秘机制。[‘They Should Be Dead’: How Snow Insects Survive Freezing Temps](https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/)  
+一项涉及近1万名患者的研究揭示了缓解膝关节炎疼痛的有效方法。[详情](https://www.sciencedaily.com/releases/2026/12/261202040559.htm)  
+科学家破解了一具400年沉船锁具的秘密编码。[详情](https://www.sciencedaily.com/releases/2026/12/261201005910.htm)
 
 ## 🧑‍💻 HN 精选  
-用户讨论了开源模型与闭源模型的差距。[How far behind are open-weight models?](https://news.ycombinator.com/item?id=50748168)  
-美国银行被曝将用户社保号码分享给广告巨头。[US banks are sharing Social Security numbers with advertising giants Reddit, X](https://news.ycombinator.com/item?id=50759957)  
-谷歌因 AI 警报延迟导致用户收到 7.6 万美元账单。[Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://news.ycombinator.com/item?id=50760520)
+[884分/402评] 你的注意力价值10万美元。[详情](https://news.ycombinator.com/item?id=50772169)  
+[661分/296评] Google Play Integrity 封锁了替代操作系统。[详情](https://news.ycombinator.com/item?id=50770970)  
+[533分/325评] 加州将要求企业为客户提供人工支持。[详情](https://news.ycombinator.com/item?id=50771319)  
+[407分/198评] OpenSSH 将默认生成的密钥类型切换为 ECDSA NISTP384。[详情](https://news.ycombinator.com/item?id=50772977)  
+[351分/324评] Anthropic 和 OpenAI 就密码学最新进展发表联合声明。[详情](https://news.ycombinator.com/item?id=50775641)
