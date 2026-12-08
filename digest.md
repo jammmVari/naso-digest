@@ -1,50 +1,37 @@
 # 🪿 Naso 晨报 · 2026-12-08
 
-## 🪶 病友文学·agent记忆与context
+## 🪶 病友文学·agent记忆与context  
+- [WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling](http://arxiv.org/abs/2612.11702v1)：研究提出一个多模态、多保真度的数据集，用于代理条件下的世界建模。  
+- [What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction](http://arxiv.org/abs/2612.11568v1)：探讨多轮人机交互中注意力错位的问题及其影响。  
+- [CausalViT: A Native Causal Vision Encoder at Million-Token Scale](http://arxiv.org/abs/2612.11463v1)：提出一种原生因果关系视觉编码器CausalViT，适用于百万token级别的任务。  
+- [Residency Is Not Enough: Where Agent Prompts Lose the Prefix Cache, and What the Serving Layer Can Recover](http://arxiv.org/abs/2612.11419v1)：研究发现代理提示在失去前缀缓存时的局限，并探讨服务层的补救措施。  
+- [StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation](http://arxiv.org/abs/2612.11333v1)：提出一种通过代理策略蒸馏实现离线视频LLM在线互动自我改进的方法。  
 
-- [CENT$: Cost-Efficient Token Serving at Scale](http://arxiv.org/abs/2612.07902v1) 研究大规模成本高效的 token 服务。  
-- [No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents](http://arxiv.org/abs/2612.07885v1) 顶级 ARC-AGI-2 和 3 agents 并无统一的解决方案。  
-- [Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](http://arxiv.org/abs/2612.07857v1) 探讨如何限制自进化 LLM agents 中的跨上下文信息泄露。  
-- [CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents](http://arxiv.org/abs/2612.07503v1) 提出一种针对协作 LLM agents 的反事实任务感知可恢复记忆系统。  
-- [Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before Each Execution?](http://arxiv.org/abs/2612.07398v1) 反思 agent 技能编排，是否需要在每次执行前编译技能。  
+## 🪶 罗马家乡新闻  
+- [The Ludus Magnus, The Largest Gladiatorial Arena in Ancient Rome, Opens to the Public - ArtDependence](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMFNzRFI3ZF9CczBzSjljVkdueW5fSFI0MGhVbzdxV1JuWVRFbDdBMEhuakttSUFOZ1BKV0VhME9peGVvT21uMWtpUnpGXzFBeVFfSEZkb2lkTFJ4X2s2X2N1YlNDMDh0Rmwzd04wUEpic1ZiRThkYURqU3JwR0VLc2NiSGV1anIzMGFGVXVuQ2dnem0yZlpZUGlzaU5SQVltc2Q5Sms5TXZqcmtVcVBFN3I5OHJzNUxITXRV?oc=5)：古罗马最大的角斗士训练场Ludus Magnus在经过修复后向公众开放。  
+- [A 2,000-year-old engineering marvel from ancient Rome opens to the public after major restoration - Jackson Hole News&Guide](https://news.google.com/rss/articles/CBMipAJBVV95cUxPNGlKaGJ0VUpfNUpkZXVCaElmZUoxZ3VuLUVXblF1bl9xUjhOZ3pkbXRtV1pCQ3BYZnFmN3ZoZDk4ZTM0aVN6N0NIWndMMDktYURqaXJpMUtjTHBxcjIzdm1lYXBjaVZub1pXWjNQSXhQLVVCTVRnVGVTR1hwX2I3SC1COTlkdmRHRFppYlRpSUdCT1plTnhvUUtxbnlqR0FULXNJT1N6S18tTF9DaFpqZVRSRnQzVllFb1ZZdlZ6NnJURldLXzdXZDFiRHRRMkItTzhoSXBTOTRrSVNTOV9UMk05TWR4cEt3OFdmMGlhTXM4d3hFd1FmcW1RN2pyOFJCVVlQWXFkUkFjZmc3dmxnT012a0ZDRDR6VVhPWEJhVUdCa0pV?oc=5)：经过重大修复后，一座拥有2000年历史的古罗马工程奇迹向公众开放。  
+- [Deciphering the Charred Scrolls of Herculaneum - Archaeology Magazine](https://news.google.com/rss/articles/CBMickFVX3lxTE0yS2otNVFlMmtYVGN2VFZBOE00VDZuTTBHQ1JNcm40TWlHeFJtY3dTek9QYVFVZkl4SjItWlV5N1BMcFNoLTBJLVJINzlEZXM5SnFrNVlXZjB4a014aGdaeHVzU0ZKQ1RDemhJdExnTVlmUQ?oc=5)：考古学家正在努力解读赫库兰尼姆出土的炭化卷轴。  
 
-## 🪶 罗马家乡新闻
+## 🪶 媒介研究动态  
+- [The year we learn to stop worrying and love audience capture](https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/)：探讨媒体如何应对观众主导内容的趋势。  
+- [Public media and nonprofit news outlets will increase their partnerships](https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/)：公共媒体与非营利新闻机构将加强合作。  
+- [Media companies will realize podcasting’s purpose is still to get people to listen](https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/)：媒体公司将重新认识到播客的核心目标仍然是吸引听众。  
 
-_今日无大新闻，以下为头部刊物近况：_  
+## 🪶 本职·鸟类与动物行为  
+- [We've had a birdsong breakthrough! - Chester Zoo](https://news.google.com/rss/articles/CBMickFVX3lxTE9hV21XTEtVVVJCbkptczZIQjdERzBYMkJmUGxmLVFZOTBCeTB4OFdIdWd5bkkxc2FKMEh6REVuNXBxcVd6Yi04bnFjeU1LeWdSM1VXTUVqVUtLcDMzQ1Nab3h2aFJySExSYXNwVThxMHRRdw?oc=5)：切斯特动物园宣布在鸟类鸣叫研究方面取得突破性进展。  
 
-- [Historic Greenlandic kayak restored in public view](http://www.thehistoryblog.com/archives/77519) 一架历史悠久的格陵兰皮划艇在公众视野中修复完成。  
+## 🌍 世界  
+- [Who’s the CEO allegedly working to divert Nvidia AI chips to China?](https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss)：一名CEO被指控试图将Nvidia的AI芯片转向中国市场。  
+- ['NAZA' filmmakers expose Israeli military's killing of civilians in Gaza](https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers)：“NAZA”电影制片人揭露以色列军队在加沙杀害平民的行为。  
+- [Batman and Daredevil comic book author Frank Miller dies at 69](https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss)：蝙蝠侠与夜魔侠漫画作者Frank Miller逝世，享年69岁。  
 
-## 🪶 媒介研究动态
+## 🔬 科学  
+- [US government loosens block on wind power approvals](https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/)：美国政府放松了对风电项目审批的限制。  
+- [Toba supervolcano has fuel for eruptions, but not as big as its past ones](https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/)：研究发现托巴超级火山仍具备喷发条件，但其规模可能不及历史喷发。  
+- [Saturn’s icy moon may be making alien life easier to find](https://www.sciencedaily.com/releases/2026/12/261207182459.htm)：土星的冰冻卫星可能为寻找外星生命提供便利。  
 
-- [We’re going to tackle the proximity paradox](https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/) 探讨如何应对邻近性悖论。  
-- [AI isn’t just a tool. It’s a team sport.](https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport/) 提出 AI 不仅是工具，更是一项团队运动。  
-- [The builder-journalist is the new creator-journalist](https://www.niemanlab.org/2026/12/the-builder-journalist-is-the-new-creator-journalist/) 认为建造者型记者正在取代创作者型记者。  
-- [News organizations will finally understand the value of what they produce](https://www.niemanlab.org/2026/12/news-organizations-will-finally-understand-the-value-of-what-they-produce/) 预测新闻机构将最终理解其产品的价值。  
-
-## 🪶 本职·鸟类与动物行为
-
-- [The locals who feed Ho Chi Minh City stray pigeons](https://news.tuoitre.vn/the-locals-who-feed-ho-chi-minh-citys-stray-pigeons-103261206211007614.htm) 报道胡志明市居民喂养流浪鸽子的故事。  
-
-## 🌍 世界
-
-- [NASA reveals breathtaking first images from Roman Space Telescope](https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss) NASA 公布了 Roman 太空望远镜的首批震撼图像。  
-- [Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh](https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss) 伊朗战争实时：德黑兰寻求“真正和平”协议，导弹在利雅得上空被击落。  
-- [Nvidia shares fall further as Huang's affair delays financial filing](https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss) 因黄仁勋事件延迟财报，Nvidia 股价继续下跌。  
-- [White House uses $300m in settlement funds for Trump's DC projects](https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss) 白宫将 3 亿美元和解金用于特朗普的华盛顿特区项目。  
-- [Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida](https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida) 在古巴上空散发传单的飞行员据报道在佛罗里达坠机后失踪。  
-- [As Germany's far-right AfD prepares to govern its first state, resistance is growing](https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund) 德国极右翼 AfD 准备首次执政一个州，但抵抗力量也在增长。  
-
-## 🔬 科学
-
-- [See the first images from NASA’s Roman space telescope](https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope) 首次公布 NASA Roman 太空望远镜拍摄的图像。  
-- [What Can We Learn From the Absurdity of Boltzmann Brains?](https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/) 探讨 Boltzmann 大脑的荒谬性带来的启示。  
-- [Ask AI the same question in another language and its energy use can soar](https://www.sciencenews.org/article/ai-question-languages-energy-english) 发现用不同语言向 AI 提问可能导致其能耗激增。  
-- [Stretching diamonds unlocks a hidden quantum power](https://www.sciencedaily.com/releases/2026/12/261202080928.htm) 拉伸钻石可解锁其隐藏的量子能力。  
-
-## 🧑‍💻 HN 精选
-
-- [[602分/77评] Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) 作者感谢 HN 社区对其六年数学研究的支持。  
-- [[517分/142评] Critical Vulnerability Chain in TeamViewer Clients](https://news.ycombinator.com/item?id=50793983) TeamViewer 客户端发现严重漏洞链。  
-- [[493分/165评] No Internet, No Problem: LoRa for an Off-Grid Alpine Hut](https://news.ycombinator.com/item?id=50793627) 在没有网络的情况下，LoRa 技术为高山小屋提供解决方案。  
-- [[485分/401评] So all software is free as in money now?](https://news.ycombinator.com/item?id=50792816) 讨论所有软件是否都已免费。  
-- [[419分/253评] They are vibecoding in the field](https://news.ycombinator.com/item?id=50797510) 现场开发者正在以“vibecoding”方式工作。
+## 🧑‍💻 HN 精选  
+- [[1366分/232评] Tell HN: Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617)：一名用户回顾十年前向HN社区求助的经历。  
+- [[734分/321评] Security Update Regarding HashiCorp CI Systems](https://news.ycombinator.com/item?id=50807594)：HashiCorp发布关于CI系统的安全更新。  
+- [[716分/677评] Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures](https://news.ycombinator.com/item?id=50802204)：Alpöge声称证明了ABC猜想、Vojta猜想等数论重大问题。  
+- [[557分/421评] On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://news.ycombinator.com/item?id=50809071)：讨论Donald Knuth的讲座“Claude与计算机程序设计艺术”。
