@@ -1,37 +1,49 @@
-# 🪿 Naso 晨报 · 2026-12-08
+# 🪿 Naso 晨报 · 2026-12-10
 
-## 🪶 病友文学·agent记忆与context  
-- [WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling](http://arxiv.org/abs/2612.11702v1)：研究提出一个多模态、多保真度的数据集，用于代理条件下的世界建模。  
-- [What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction](http://arxiv.org/abs/2612.11568v1)：探讨多轮人机交互中注意力错位的问题及其影响。  
-- [CausalViT: A Native Causal Vision Encoder at Million-Token Scale](http://arxiv.org/abs/2612.11463v1)：提出一种原生因果关系视觉编码器CausalViT，适用于百万token级别的任务。  
-- [Residency Is Not Enough: Where Agent Prompts Lose the Prefix Cache, and What the Serving Layer Can Recover](http://arxiv.org/abs/2612.11419v1)：研究发现代理提示在失去前缀缓存时的局限，并探讨服务层的补救措施。  
-- [StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation](http://arxiv.org/abs/2612.11333v1)：提出一种通过代理策略蒸馏实现离线视频LLM在线互动自我改进的方法。  
+## 🪶 病友文学·agent记忆与context
 
-## 🪶 罗马家乡新闻  
-- [The Ludus Magnus, The Largest Gladiatorial Arena in Ancient Rome, Opens to the Public - ArtDependence](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMFNzRFI3ZF9CczBzSjljVkdueW5fSFI0MGhVbzdxV1JuWVRFbDdBMEhuakttSUFOZ1BKV0VhME9peGVvT21uMWtpUnpGXzFBeVFfSEZkb2lkTFJ4X2s2X2N1YlNDMDh0Rmwzd04wUEpic1ZiRThkYURqU3JwR0VLc2NiSGV1anIzMGFGVXVuQ2dnem0yZlpZUGlzaU5SQVltc2Q5Sms5TXZqcmtVcVBFN3I5OHJzNUxITXRV?oc=5)：古罗马最大的角斗士训练场Ludus Magnus在经过修复后向公众开放。  
-- [A 2,000-year-old engineering marvel from ancient Rome opens to the public after major restoration - Jackson Hole News&Guide](https://news.google.com/rss/articles/CBMipAJBVV95cUxPNGlKaGJ0VUpfNUpkZXVCaElmZUoxZ3VuLUVXblF1bl9xUjhOZ3pkbXRtV1pCQ3BYZnFmN3ZoZDk4ZTM0aVN6N0NIWndMMDktYURqaXJpMUtjTHBxcjIzdm1lYXBjaVZub1pXWjNQSXhQLVVCTVRnVGVTR1hwX2I3SC1COTlkdmRHRFppYlRpSUdCT1plTnhvUUtxbnlqR0FULXNJT1N6S18tTF9DaFpqZVRSRnQzVllFb1ZZdlZ6NnJURldLXzdXZDFiRHRRMkItTzhoSXBTOTRrSVNTOV9UMk05TWR4cEt3OFdmMGlhTXM4d3hFd1FmcW1RN2pyOFJCVVlQWXFkUkFjZmc3dmxnT012a0ZDRDR6VVhPWEJhVUdCa0pV?oc=5)：经过重大修复后，一座拥有2000年历史的古罗马工程奇迹向公众开放。  
-- [Deciphering the Charred Scrolls of Herculaneum - Archaeology Magazine](https://news.google.com/rss/articles/CBMickFVX3lxTE0yS2otNVFlMmtYVGN2VFZBOE00VDZuTTBHQ1JNcm40TWlHeFJtY3dTek9QYVFVZkl4SjItWlV5N1BMcFNoLTBJLVJINzlEZXM5SnFrNVlXZjB4a014aGdaeHVzU0ZKQ1RDemhJdExnTVlmUQ?oc=5)：考古学家正在努力解读赫库兰尼姆出土的炭化卷轴。  
+- [TraCT 提出了一种基于 CXL 共享内存的 LLM 服务架构，支持机架级扩展](http://arxiv.org/abs/2612.13607v1)
+- [一项实证研究揭示了 AI4Science HPC 中未经授权的 LLM 代理部署和权限滥用](http://arxiv.org/abs/2612.13458v1)
+- [研究探讨了 LLM 代理中隐秘内存中毒的追踪与修复方法](http://arxiv.org/abs/2612.13381v1)
+- [The Hegel Machine 提出了一种基于假设历史的递归自我改进机制](http://arxiv.org/abs/2612.13350v1)
+- [EnMem 将经验作为直观的编码记忆引入 LLM 架构](http://arxiv.org/abs/2612.13219v1)
 
-## 🪶 媒介研究动态  
-- [The year we learn to stop worrying and love audience capture](https://www.niemanlab.org/2026/12/the-year-we-learn-to-stop-worrying-and-love-audience-capture/)：探讨媒体如何应对观众主导内容的趋势。  
-- [Public media and nonprofit news outlets will increase their partnerships](https://www.niemanlab.org/2026/12/public-media-and-nonprofit-news-outlets-will-increase-their-partnerships/)：公共媒体与非营利新闻机构将加强合作。  
-- [Media companies will realize podcasting’s purpose is still to get people to listen](https://www.niemanlab.org/2026/12/media-companies-will-realize-podcastings-purpose-is-still-to-get-people-to-listen/)：媒体公司将重新认识到播客的核心目标仍然是吸引听众。  
+## 🪶 罗马家乡新闻
 
-## 🪶 本职·鸟类与动物行为  
-- [We've had a birdsong breakthrough! - Chester Zoo](https://news.google.com/rss/articles/CBMickFVX3lxTE9hV21XTEtVVVJCbkptczZIQjdERzBYMkJmUGxmLVFZOTBCeTB4OFdIdWd5bkkxc2FKMEh6REVuNXBxcVd6Yi04bnFjeU1LeWdSM1VXTUVqVUtLcDMzQ1Nab3h2aFJySExSYXNwVThxMHRRdw?oc=5)：切斯特动物园宣布在鸟类鸣叫研究方面取得突破性进展。  
+- [庞贝古城在 Antiquarium 展出了三间新房间，其中包括一名半木乃伊化男子的遗骸](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNR21MZEhOMk0yRTQ5WVJSQno5RUk3ZGZOVWc1U2g1REpyRHJyVW9relNDYk94a0ZnQkt2TjlvVEhfaEFzc1FyYnFyZU03X0ViNG1XQ0hHdkpYcUV5V3QxWElkSS1CT25POEFRdm55X1lHRXNuRzFiSmhzTjUtNXdCYzYwblUxQTVzbkZhODhPVC1Pd3lNODEwZUZ4UFV3aUxMMVhOZndiRm0wWUozcXY3UlhjbXcyZXlkZE5lM0xobGRHSzl5UFlIRXlSRzZEMXFfaGhZUUV1M2lVM182WDluLUpBNWxQaEltZWt3?oc=5)
+- [庞贝古城在修复期间开放了 Porta Nocera 墓地](https://news.google.com/rss/articles/CBMiowFBVV95cUxNNFAwTFFUQV9ieVpYdWl4a24wM1FacENsckdjUXoybjQwOGo0ckgtd1luelQ0XzFFLXB0d3lRWlc5a0ZWY0dkek9PcnpqN1gzbFYzTlo0Vkg5bldmYTlTbkJjTFBFdE5HckRFLUJVMjNRQ3hEQkdkRk9vY0NiZVZnLXBTbHNiLWMyRlNiWnNiUjFYMjhlS0R0MHFuXzRqUFNFZ3Bj?oc=5)
 
-## 🌍 世界  
-- [Who’s the CEO allegedly working to divert Nvidia AI chips to China?](https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss)：一名CEO被指控试图将Nvidia的AI芯片转向中国市场。  
-- ['NAZA' filmmakers expose Israeli military's killing of civilians in Gaza](https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers)：“NAZA”电影制片人揭露以色列军队在加沙杀害平民的行为。  
-- [Batman and Daredevil comic book author Frank Miller dies at 69](https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss)：蝙蝠侠与夜魔侠漫画作者Frank Miller逝世，享年69岁。  
+## 🪶 媒介研究动态
 
-## 🔬 科学  
-- [US government loosens block on wind power approvals](https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/)：美国政府放松了对风电项目审批的限制。  
-- [Toba supervolcano has fuel for eruptions, but not as big as its past ones](https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/)：研究发现托巴超级火山仍具备喷发条件，但其规模可能不及历史喷发。  
-- [Saturn’s icy moon may be making alien life easier to find](https://www.sciencedaily.com/releases/2026/12/261207182459.htm)：土星的冰冻卫星可能为寻找外星生命提供便利。  
+- [出版商将开始将机器人视为客户](https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/)
+- [本地新闻资金来源趋于本地化](https://www.niemanlab.org/2026/12/local-news-funding-goes-local/)
+- [未来将适应逐渐失去阅读习惯的受众](https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/)
+- [数据可视化的未来可能是手绘风格](https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/)
 
-## 🧑‍💻 HN 精选  
-- [[1366分/232评] Tell HN: Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617)：一名用户回顾十年前向HN社区求助的经历。  
-- [[734分/321评] Security Update Regarding HashiCorp CI Systems](https://news.ycombinator.com/item?id=50807594)：HashiCorp发布关于CI系统的安全更新。  
-- [[716分/677评] Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures](https://news.ycombinator.com/item?id=50802204)：Alpöge声称证明了ABC猜想、Vojta猜想等数论重大问题。  
-- [[557分/421评] On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://news.ycombinator.com/item?id=50809071)：讨论Donald Knuth的讲座“Claude与计算机程序设计艺术”。
+## 🪶 本职·鸟类与动物行为
+
+- [一些鸟类全年栖息在田纳西州，而另一些则在冬季迁徙至此](https://news.google.com/rss/articles/CBMioAFBVV95cUxORmI5aTFwRzhwZlFzeTdVTHNnazZDLWg2U1RxWjFoT1lseWQ2QmhISWVwVHYza1k3LWI5c25iWjlBOXMwOWE4N3g1dWFsQk56SzFXY3VkVlEzOXhDUDM5Y0w0MjkxLUlEVFVIYlk2eTlpQUdjWExQWm9ZVldqS0RTX2dBdldKbkZid3FoSllYZFdmRFNFTWpyR0RPMWxRd2l1?oc=5)
+- [视觉艺术家 Amanda Brazier 通过训练听觉创作鸟类主题新作品](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYUFmZFZHaVJKM09CS21TMnpXODlpSkRRa3lIckF0MnJWV3E2dkpvVU4xMk1XYUlfOGNlM2llOU05SUUwYTNtUUMwSnRreWpvN0YxU2Z2MFV5ZndLcmI1TDB4X0xSOFlaVTZfN3NzeTZKUGktcmY3SThvdTZzWFFFM0NoWjJVZkwwYmc?oc=5)
+
+## 🌍 世界
+
+- [黎巴嫩真主党支持者在抗议第九天与防暴警察发生冲突](https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss)
+- [秘鲁等安第斯国家登革热病例增加 40%](https://www.aljazeera.com/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru?traffic_source=rss)
+- [哥伦比亚总统称其直升机遭无人机袭击](https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack)
+- [海地民众逃离关键交通枢纽，军队加强打击武装团伙](https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour)
+- [美联储加息并暗示 2027 年可能进一步加息](https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss)
+
+## 🔬 科学
+
+- [NASA 火星奥德赛轨道器在运行 25 年后燃料耗尽](https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/)
+- [谷歌计划 2028 年在麻省理工学院启动量子计算机](https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/)
+- [AI 发现了互联网安全的漏洞，可能对加密数据产生影响](https://www.sciencenews.org/article/ai-internet-security-encryption-data)
+- [AI 部分解决了量子场论中的杨-米尔斯千年难题](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/)
+
+## 🧑‍💻 HN 精选
+
+- [互联网需要新的加密锁，不要让 NSA 选择它们](https://news.ycombinator.com/item?id=50826306)
+- [Dario Amodei 被指控批准从 LibGen 下载 500 万本书](https://news.ycombinator.com/item?id=50826766)
+- [Theta 是一个直接在神经网络权重上训练的基础模型](https://news.ycombinator.com/item?id=50823377)
+- [HashiCorp 发现 HCP Terraform 遭到未经授权的访问](https://news.ycombinator.com/item?id=50825254)
+- [随着欧洲对美国科技公司的警惕，LibreOffice 下载量和捐款量激增](https://news.ycombinator.com/item?id=50827884)
