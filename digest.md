@@ -1,49 +1,44 @@
-# 🪿 Naso 晨报 · 2026-12-10
+# 🪿 Naso 晨报 · 2026-12-11
 
-## 🪶 病友文学·agent记忆与context
+## 🪶 病友文学·agent记忆与context  
+- [Towards a Zero-Trust Communication Plane for Networked LLM Agent Systems](http://arxiv.org/abs/2612.17184v1) 探索了一种面向LLM代理系统的零信任通信框架。  
+- [ASSAY: Testing Harness Edits Where the Agent Fails](http://arxiv.org/abs/2612.17171v1) 提出了一种针对代理失败场景的测试工具。  
+- [RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems](http://arxiv.org/abs/2612.17124v1) 研究了多代理系统中基于角色所有权的记忆与协作痕迹机制。  
+- [Consensus-Gated Lateral Prompting for Mathematical Discovery](http://arxiv.org/abs/2612.17067v1) 探讨了基于共识的门控横向提示方法在数学发现中的应用。  
+- [From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents](http://arxiv.org/abs/2612.16865v1) 分析了数据代理从任务解决到数据空间学习的能力。  
 
-- [TraCT 提出了一种基于 CXL 共享内存的 LLM 服务架构，支持机架级扩展](http://arxiv.org/abs/2612.13607v1)
-- [一项实证研究揭示了 AI4Science HPC 中未经授权的 LLM 代理部署和权限滥用](http://arxiv.org/abs/2612.13458v1)
-- [研究探讨了 LLM 代理中隐秘内存中毒的追踪与修复方法](http://arxiv.org/abs/2612.13381v1)
-- [The Hegel Machine 提出了一种基于假设历史的递归自我改进机制](http://arxiv.org/abs/2612.13350v1)
-- [EnMem 将经验作为直观的编码记忆引入 LLM 架构](http://arxiv.org/abs/2612.13219v1)
+## 🪶 罗马家乡新闻  
+- [Cuba vs Herculaneum Boys Basketball - Dec 10, 2026 - Sports Illustrated](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSFFjTk1lU1ZISkw1ZDh3d09FRWRwLTNoN3Rfckp3Z251NGRvWWdhcFlmZGNkSVY0Uk51cVJwY0s4am5ETjVIdXFleVBTSmtvaW9kNWUtajI1Rm5pRml2ZlhRR2tMQ1JQMGdNT0JzQ3M2em9mWVdIeXBPSHRLa3hacmxCY0cyYnJtOUstUHUtTHYtTGl0?oc=5) Herculaneum篮球队与Cuba队的比赛结果引发关注。  
+- [Lady Indians score another first-round win at Herculaneum - Missourian | Washington, MO](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWFI0TF9ObDhGR1duc056RnNpLXRoTWR0U2k4Mmg2Tl81bnhMMXNCcElHOWViQVJ4aXBQZEJYTW9seTQzWDZFY1dORU5vdEFLMjItNGdhT0Y0TDBrVE94WW9MbktfT2pGMG84OHp2S0RQT1N2MVpia3R0RXBxcm1rd1dOVkc1UGxiRU1reU9KZjhMZzZueHRpTUF3LVE1VUcyY1NuOUZXYlRMNk5UN0ZTMXg0NXRQV29oc3MtTnVFZjNTMUdxRGZDOW1sLThKTXRBQUw4NXl6RkM?oc=5) Lady Indians队在Herculaneum的首轮比赛中再度获胜。  
 
-## 🪶 罗马家乡新闻
+## 🪶 媒介研究动态  
+- [Another AI future is possible](https://www.niemanlab.org/2026/12/another-ai-future-is-possible/) 探讨了AI未来发展的另一种可能性。  
+- [Subscriptions stop being about access](https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/) 分析了订阅模式从访问权向其他价值的转变。  
+- [A Watergate moment for sports journalism](https://www.niemanlab.org/2026/12/a-watergate-moment-for-sports-journalism/) 讨论了体育新闻界的“水门事件”时刻。  
+- [Newsrooms’ bad romance with prediction markets](https://www.niemanlab.org/2026/12/newsrooms-bad-romance-with-prediction-markets/) 分析了新闻编辑室与预测市场之间的复杂关系。  
+- [We’ll see a for-profit boom in local news](https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news/) 预测地方新闻将迎来营利性发展的热潮。  
 
-- [庞贝古城在 Antiquarium 展出了三间新房间，其中包括一名半木乃伊化男子的遗骸](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNR21MZEhOMk0yRTQ5WVJSQno5RUk3ZGZOVWc1U2g1REpyRHJyVW9relNDYk94a0ZnQkt2TjlvVEhfaEFzc1FyYnFyZU03X0ViNG1XQ0hHdkpYcUV5V3QxWElkSS1CT25POEFRdm55X1lHRXNuRzFiSmhzTjUtNXdCYzYwblUxQTVzbkZhODhPVC1Pd3lNODEwZUZ4UFV3aUxMMVhOZndiRm0wWUozcXY3UlhjbXcyZXlkZE5lM0xobGRHSzl5UFlIRXlSRzZEMXFfaGhZUUV1M2lVM182WDluLUpBNWxQaEltZWt3?oc=5)
-- [庞贝古城在修复期间开放了 Porta Nocera 墓地](https://news.google.com/rss/articles/CBMiowFBVV95cUxNNFAwTFFUQV9ieVpYdWl4a24wM1FacENsckdjUXoybjQwOGo0ckgtd1luelQ0XzFFLXB0d3lRWlc5a0ZWY0dkek9PcnpqN1gzbFYzTlo0Vkg5bldmYTlTbkJjTFBFdE5HckRFLUJVMjNRQ3hEQkdkRk9vY0NiZVZnLXBTbHNiLWMyRlNiWnNiUjFYMjhlS0R0MHFuXzRqUFNFZ3Bj?oc=5)
+## 🪶 本职·鸟类与动物行为  
+_今日无大新闻，以下为头部刊物近况：_  
+- [Eagles hunting human-sized baboons could rewrite the story of our evolution](https://www.sciencedaily.com/releases/2026/12/261202080908.htm) 老鹰捕猎人类大小的狒狒可能改写人类进化史。  
 
-## 🪶 媒介研究动态
+## 🌍 世界  
+- [Will the US government shut down? Here’s what to know](https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss) 美国政府是否会停摆？这里是一些关键信息。  
+- [Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss) 以色列新总理Gadi Eisenkot在取代内塔尼亚胡后主持了首次内阁会议。  
+- [Anthropic says ‘catastrophic’ AI risks have grown since last assessment](https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss) Anthropic指出“灾难性”AI风险自上次评估以来有所增加。  
+- [Gadi Eisenkot is Israel's new PM – how could it change the country?](https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss) Gadi Eisenkot成为以色列新总理，这可能如何改变该国？  
+- [Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed](https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed) Diana“复仇礼服”拍出580万美元，买家身份揭晓。  
+- [Canada launches first foreign spy agency ‘to determine own destiny’](https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency) 加拿大成立首个外国间谍机构，旨在“决定自己的命运”。  
 
-- [出版商将开始将机器人视为客户](https://www.niemanlab.org/2026/12/publishers-will-start-seeing-bots-as-customers/)
-- [本地新闻资金来源趋于本地化](https://www.niemanlab.org/2026/12/local-news-funding-goes-local/)
-- [未来将适应逐渐失去阅读习惯的受众](https://www.niemanlab.org/2026/12/well-adapt-to-an-audience-that-is-unlearning-how-to-read/)
-- [数据可视化的未来可能是手绘风格](https://www.niemanlab.org/2026/12/the-future-of-data-visualization-is-hand-drawn/)
+## 🔬 科学  
+- [The US needs rare earth minerals. This startup has a cleaner way to get them.](https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/) 美国需要稀土矿产，一家初创公司提出了一种更清洁的获取方式。  
+- [Evidence for climate change’s impact on health continues to mount](https://www.sciencenews.org/article/climate-change-health-endangerment) 气候变化对健康影响的证据不断增加。  
+- [A second person has died from alpha-gal syndrome](https://www.sciencenews.org/article/alpha-gal-syndrome-death-tick-red-meat-allergy) 第二例因alpha-gal综合征（蜱虫叮咬导致的红肉过敏）死亡案例出现。  
+- [Astronomers discover the first known “disappearing planet”](https://www.sciencedaily.com/releases/2026/12/261209060225.htm) 天文学家发现首颗“消失的行星”。  
 
-## 🪶 本职·鸟类与动物行为
-
-- [一些鸟类全年栖息在田纳西州，而另一些则在冬季迁徙至此](https://news.google.com/rss/articles/CBMioAFBVV95cUxORmI5aTFwRzhwZlFzeTdVTHNnazZDLWg2U1RxWjFoT1lseWQ2QmhISWVwVHYza1k3LWI5c25iWjlBOXMwOWE4N3g1dWFsQk56SzFXY3VkVlEzOXhDUDM5Y0w0MjkxLUlEVFVIYlk2eTlpQUdjWExQWm9ZVldqS0RTX2dBdldKbkZid3FoSllYZFdmRFNFTWpyR0RPMWxRd2l1?oc=5)
-- [视觉艺术家 Amanda Brazier 通过训练听觉创作鸟类主题新作品](https://news.google.com/rss/articles/CBMiigFBVV95cUxNYUFmZFZHaVJKM09CS21TMnpXODlpSkRRa3lIckF0MnJWV3E2dkpvVU4xMk1XYUlfOGNlM2llOU05SUUwYTNtUUMwSnRreWpvN0YxU2Z2MFV5ZndLcmI1TDB4X0xSOFlaVTZfN3NzeTZKUGktcmY3SThvdTZzWFFFM0NoWjJVZkwwYmc?oc=5)
-
-## 🌍 世界
-
-- [黎巴嫩真主党支持者在抗议第九天与防暴警察发生冲突](https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss)
-- [秘鲁等安第斯国家登革热病例增加 40%](https://www.aljazeera.com/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru?traffic_source=rss)
-- [哥伦比亚总统称其直升机遭无人机袭击](https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack)
-- [海地民众逃离关键交通枢纽，军队加强打击武装团伙](https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour)
-- [美联储加息并暗示 2027 年可能进一步加息](https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss)
-
-## 🔬 科学
-
-- [NASA 火星奥德赛轨道器在运行 25 年后燃料耗尽](https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/)
-- [谷歌计划 2028 年在麻省理工学院启动量子计算机](https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/)
-- [AI 发现了互联网安全的漏洞，可能对加密数据产生影响](https://www.sciencenews.org/article/ai-internet-security-encryption-data)
-- [AI 部分解决了量子场论中的杨-米尔斯千年难题](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/)
-
-## 🧑‍💻 HN 精选
-
-- [互联网需要新的加密锁，不要让 NSA 选择它们](https://news.ycombinator.com/item?id=50826306)
-- [Dario Amodei 被指控批准从 LibGen 下载 500 万本书](https://news.ycombinator.com/item?id=50826766)
-- [Theta 是一个直接在神经网络权重上训练的基础模型](https://news.ycombinator.com/item?id=50823377)
-- [HashiCorp 发现 HCP Terraform 遭到未经授权的访问](https://news.ycombinator.com/item?id=50825254)
-- [随着欧洲对美国科技公司的警惕，LibreOffice 下载量和捐款量激增](https://news.ycombinator.com/item?id=50827884)
+## 🧑‍💻 HN 精选  
+- [[616分/355评] Worst Car Rental Ever](https://news.ycombinator.com/item?id=50843242) 用户分享“史上最差租车体验”引发热议。  
+- [[501分/284评] GitLab pushes a prompt injection to every instance](https://news.ycombinator.com/item?id=50843712) GitLab向所有实例推送了一个提示注入漏洞引发关注。  
+- [[475分/338评] Private equity is making pet care worse, vets and owners say](https://news.ycombinator.com/item?id=50842022) 兽医和宠物主人指出私募股权正在恶化宠物护理。  
+- [[453分/254评] Gemini Transcribe 1](https://news.ycombinator.com/item?id=50841026) Gemini Transcribe 1引发技术社区讨论。  
+- [[431分/101评] Evangelion UI](https://news.ycombinator.com/item?id=50842081) Evangelion UI设计引发关注与讨论。
