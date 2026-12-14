@@ -1,41 +1,54 @@
-# 🪿 Naso 晨报 · 2026-12-13
+# 🪿 Naso 晨报 · 2026-12-14
 
-## 🪶 病友文学·agent记忆与context
+## 🪶 病友文学·agent记忆与context  
+- [Writing Rules and Returns-Only Inputs for Better Evaluation of LLM Trading Agents in Financial Backtests across Three Markets](http://arxiv.org/abs/2612.17914v1)  
+一项研究探讨了如何在金融市场回测中通过规则和仅返回输入来更好地评估LLM交易代理的表现。  
+- [Premix: Towards Optimal Caching for Hybrid LLM Serving](http://arxiv.org/abs/2612.17776v1)  
+Premix研究旨在优化混合LLM服务中的缓存机制。  
+- [Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking](http://arxiv.org/abs/2612.17570v1)  
+通过性能建模和基准测试，评估LLM推理中的并行策略。  
 
-今天没有。
+## 🪶 罗马家乡新闻  
+- [Journey Through Pompeii Opens at Dallas Museum of Art (DMA) - Focus Daily News](https://news.google.com/rss/articles/CBMikwFBVV95cUxQc0p5MTE5aE9fU3NTRklaXzR6M29oZUQxRXBFX0ptZG1lZkpXZ3k0LTdHd29JVHFtUGhPbEEtNms2QkdrTllXdGlHaUJsWjllTW9LUFViRFE5VFBfUDRFUldEdi1XRzFQY0ZRNjNUODNMYVVmbkFKVEpoUkxSQ2xvVHJoWDdzZkxZU181RGJjZnl6NGs?oc=5)  
+达拉斯艺术博物馆开幕庞贝古城展览，平日门票为20美元。  
 
-## 🪶 罗马家乡新闻
+## 🪶 媒介研究动态  
+今天没有。  
 
-- [庞贝古城展览：来自那不勒斯国家考古博物馆的杰作将在北德克萨斯展出](https://news.google.com/rss/articles/CBMibkFVX3lxTFBUOHZiYW96RlRweUVSNjNMV0tINFVUdlFyblFyeDh2cDVXd3J1c1pGcUFQRTB0MFlWNnNoM3dIZF9zTUJyX20tLW9xd0pmU2RrZXplQ3V6NlhWczg5amNUTXJzdHpNREt6NWM2ZWVn?oc=5)
-- [庞贝门票自明年1月1日起调整为26欧元，30天内有效](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdUpZX2hpWmdkR1pESUxQdFJzUXN2dFd0ZUI2bkFBS0pHRjNsTVBpTjJxeGRoWDFZQkhKd0VURUNpbDZZc2d5TFRNekRGZUlLbGU4RF9nYjdzRmNfYjZvekRrTE03TUJ3ZDhFZWVnRy1OZTJzWEo5dGNYNWY0QzR5MWxjbEp2LW5FT3E0?oc=5)
+## 🪶 本职·鸟类与动物行为  
+- [How conflict is changing bird migration in Nigeria as ‘Africa’s feathered locusts’ strip crops - The Guardian](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWktFZlkzTDhNbkdYNlF5YXFrcVpNLWRlOVViUm0zRUxUenlfNTRRazk0OElpUnAyZWJPX0QxV0FtSW9sREFyYUthc0lOSFhUZ2NrdTFobmlVYk9WN3EtUmhrOVVsY3ZyaVJqU25SdURLTlBKMHRPTTZxLThRTUVFVnJXV0hhMU9qLTVNTmFVUEZlT19kcDlwOXV5Rm5zeEVMajVrd1JpMlhDR1ZzMVMwUnY3NkJZZGlNZFR3?oc=5)  
+尼日利亚的冲突正在改变鸟类迁徙模式，“非洲有羽毛的蝗虫”正在破坏农作物。  
 
-## 🪶 媒介研究动态
+## 🌍 世界  
+- [39 dead in earthquake in north-west China - state media](https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss)  
+中国西北部地震导致39人死亡。  
+- [Forty Indian coal miners feared trapped after mine explosion](https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss)  
+印度一座煤矿发生爆炸，40名矿工恐被困。  
+- [Israeli teens confronted after spitting at Armenian monastery](https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-teens-confronted-after-spitting-at-armenian-monastery?traffic_source=rss)  
+以色列青少年因向亚美尼亚修道院吐痰被质问。  
+- [Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88](https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88)  
+加拿大前总理、“G20之父”保罗·马丁去世，享年88岁。  
+- [Burnham will call out Putin if he joins G20 via video](https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss)  
+若普京通过视频参加G20，伯纳姆将公开批评他。  
+- [After 8 days on the lam in an Indian forest, an escaped tiger has been captured](https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india)  
+在印度森林中逃亡8天的老虎已被捕获。  
 
-- [新闻业的阶级分化将变得更加难以忽视](https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/)
+## 🔬 科学  
+- [Time itself may have a tiny flaw that no clock can escape](https://www.sciencedaily.com/releases/2026/12/261212222916.htm)  
+时间本身可能存在微小缺陷，任何时钟都无法避免。  
+- [NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars](https://www.sciencedaily.com/releases/2026/12/261212012810.htm)  
+NASA的罗马空间望远镜捕捉到了1000万颗恒星的璀璨景象。  
+- [El Niños can trigger disease outbreaks. Can surveillance get ahead of it?](https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/)  
+厄尔尼诺现象可能引发疾病爆发，监测是否能提前预警？  
 
-## 🪶 本职·鸟类与动物行为
-
-- [一位退休女士搬到乡村听鸟鸣，如今却被64英尺高墙后的燃气涡轮噪音困扰，她的45万美元住宅因此难以出售](https://news.google.com/rss/articles/CBMixAJBVV95cUxQN1dvVzBfbGRCbGNDZmlkM0RlSmItdkFiZjdMeWJkUzVyWG1mMVZtUjVOc1EzLW9pS2FIbUhJTi12SW55SndqVGViS2k2VS1GYk82c2FnNE9lam1Ud2RIcWR1ZUxkT0lSaTQtS0NvSjAyY0hhMVd5QU5ta2k1SHZCVUVfVDdFMmZfZzhJRW5GM25UdWJOV0ppc0xwdF9NNG1iZklkVGhCdnV2Q2J1MGVtSnljaGlqTlJEc0ZqSDNqWUdQbERCMTV1b3FkSEcyWTVXRmlEWVdQMzhqMlNkSjd3TF9SWWZJa3VmRk5tUS00YWR0cHV5MFJOdG1ld1NMNkprWXdMZnN0UF9SdW1vTDNJSGltR1dCN1hPaVpxZUNULWNIYkxzRXJSYVdFZWo1RzhFVDgyS0lFLThKN2pMdXVJZl9qWGU?oc=5)
-- [Birdsong与当地艺术家Katol Lo合作推出冬日火锅下午茶](https://news.google.com/rss/articles/CBMiggFBVV95cUxNZUVRQkpLSm1NNlFKZEJaa1o1d3Rxc0Q5bDFGUmdwVzI1YWx1bmZRNnpfN0xZbldLZnp5R0IxOWhCeVh0YmRrZXg2U0VBNW9adF8xN2RwRndkZFhLaE04dVFUZWtCVjZvdkZZRnlObzFKdWFjaDJuRTZDdW1YbWttOTN3?oc=5)
-
-## 🌍 世界
-
-- [以色列爆发抗议活动，内塔尼亚胡动员支持者反对艾森科特](https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss)
-- [美国多地举行集会纪念被杀害的中国移民Jacky Liang](https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang?traffic_source=rss)
-- [塞尔维亚一家炸药厂爆炸，造成11人死亡，1700多人受伤](https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss)
-- [被杀害的厨师Liang Jie Cai的家人呼吁团结，全美多地举行集会纪念他](https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss)
-- [塞尔维亚发生大规模爆炸，天空被撕裂](https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning)
-- [随着对基辅的袭击升级，俄罗斯称外交官将继续面临危险](https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril)
-
-## 🔬 科学
-
-- [希格斯玻色子衰变的五千分之一概率可能揭示自然界的基本秘密](https://www.sciencedaily.com/releases/2026/12/261210215141.htm)
-- [鲨鱼安装的摄像头揭示世界上最大鱼类的秘密生活](https://www.sciencedaily.com/releases/2026/12/261210215202.htm)
-
-## 🧑‍💻 HN 精选
-
-- [[935分/286评] 停止《STOP CSAM法案》](https://news.ycombinator.com/item?id=50854703)
-- [[682分/175评] 外交官如何看待世界](https://news.ycombinator.com/item?id=50861500)
-- [[499分/478评] abc猜想 [pdf]](https://news.ycombinator.com/item?id=50867875)
-- [[349分/151评] 我在阿尔茨海默病论文中发现重复使用的图像](https://news.ycombinator.com/item?id=50870018)
-- [[287分/58评] TableTop-Beamer：桌游的大气投影映射](https://news.ycombinator.com/item?id=50867196)
+## 🧑‍💻 HN 精选  
+- [[618分/1189评] Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798)  
+HN社区讨论对未来持乐观态度的原因。  
+- [[440分/153评] AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://news.ycombinator.com/item?id=50869724)  
+AI代理成功破解HDMI的HDCP 2.x加密，使用了303台显示器的密钥。  
+- [[420分/198评] First steps on a new server](https://news.ycombinator.com/item?id=50876802)  
+讨论新服务器上的初始操作步骤。  
+- [[385分/176评] Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://news.ycombinator.com/item?id=50880229)  
+M4 Macs上的Linux支持Vulkan 1.4，M5即将发布，Gravity Linux新版本推出。  
+- [[357分/240评] AI is writing the equivalent of the public internet every 15 days](https://news.ycombinator.com/item?id=50879862)  
+AI每15天生成相当于整个公共互联网的内容。
