@@ -1,54 +1,50 @@
-# 🪿 Naso 晨报 · 2026-12-14
+# 🪿 Naso 晨报 · 2026-12-15
 
-## 🪶 病友文学·agent记忆与context  
-- [Writing Rules and Returns-Only Inputs for Better Evaluation of LLM Trading Agents in Financial Backtests across Three Markets](http://arxiv.org/abs/2612.17914v1)  
-一项研究探讨了如何在金融市场回测中通过规则和仅返回输入来更好地评估LLM交易代理的表现。  
-- [Premix: Towards Optimal Caching for Hybrid LLM Serving](http://arxiv.org/abs/2612.17776v1)  
-Premix研究旨在优化混合LLM服务中的缓存机制。  
-- [Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking](http://arxiv.org/abs/2612.17570v1)  
-通过性能建模和基准测试，评估LLM推理中的并行策略。  
+## 🪶 病友文学·agent记忆与context
 
-## 🪶 罗马家乡新闻  
-- [Journey Through Pompeii Opens at Dallas Museum of Art (DMA) - Focus Daily News](https://news.google.com/rss/articles/CBMikwFBVV95cUxQc0p5MTE5aE9fU3NTRklaXzR6M29oZUQxRXBFX0ptZG1lZkpXZ3k0LTdHd29JVHFtUGhPbEEtNms2QkdrTllXdGlHaUJsWjllTW9LUFViRFE5VFBfUDRFUldEdi1XRzFQY0ZRNjNUODNMYVVmbkFKVEpoUkxSQ2xvVHJoWDdzZkxZU181RGJjZnl6NGs?oc=5)  
-达拉斯艺术博物馆开幕庞贝古城展览，平日门票为20美元。  
+- [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](http://arxiv.org/abs/2612.22959v1) 提出原子级利用技术以提升代理机器人的效率。  
+- [ArtRL: Adaptively Rewriting Tasks Online for Agentic RL](http://arxiv.org/abs/2612.21970v1) 研究自适应在线任务重写以优化代理强化学习。  
+- [IterSim: Rethinking Training Simulation in the Agent Era](http://arxiv.org/abs/2612.21875v1) 探讨代理时代训练模拟的重新设计。  
+- [Mining Sparse Intent Prototypes from Desktop Activity for Proactive Agent Intervention](http://arxiv.org/abs/2612.21785v1) 通过桌面活动挖掘稀疏意图原型以实现主动代理干预。  
+- [Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory](http://arxiv.org/abs/2612.21580v1) 提出基于回忆的查询可重用即时构建方法以优化设备代理记忆。
 
-## 🪶 媒介研究动态  
-今天没有。  
+## 🪶 罗马家乡新闻
 
-## 🪶 本职·鸟类与动物行为  
-- [How conflict is changing bird migration in Nigeria as ‘Africa’s feathered locusts’ strip crops - The Guardian](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWktFZlkzTDhNbkdYNlF5YXFrcVpNLWRlOVViUm0zRUxUenlfNTRRazk0OElpUnAyZWJPX0QxV0FtSW9sREFyYUthc0lOSFhUZ2NrdTFobmlVYk9WN3EtUmhrOVVsY3ZyaVJqU25SdURLTlBKMHRPTTZxLThRTUVFVnJXV0hhMU9qLTVNTmFVUEZlT19kcDlwOXV5Rm5zeEVMajVrd1JpMlhDR1ZzMVMwUnY3NkJZZGlNZFR3?oc=5)  
-尼日利亚的冲突正在改变鸟类迁徙模式，“非洲有羽毛的蝗虫”正在破坏农作物。  
+- [Researchers Rediscover A Pompeii Fresco Featuring An Octopus - All That's Interesting](https://news.google.com/rss/articles/CBMigAFBVV95cUxPa2xpUHVzOG9GdWVjZ2FIU05Ub09GMmE5bldheUQ5RDloMGs1SGUtZWU3OS1oQnBVc2t4a1J3SkhlU2NSNnJremhqOVVFa2N6bzFMVDRTcldUdld0YmlHVU80N2dtNHhKQU0yR0Z6Ukk5bHlQLU0xelBuaDlKU3UyWg?oc=5) 研究人员重新发现一幅描绘章鱼的庞贝古城壁画。  
+- [Historic Springfield church welcomes worshippers back for the first time in years as Our Lady of Pompeii - The Business Journals](https://news.google.com/rss/articles/CBMif0FVX3lxTE1UNlNEcWFBV2RUcDZ0dllsY0tseEFtSVFmYWIyUll2T1NBMDJGcFpIekxuSlhIbTdCUDJLaU42N3J2SnJOTmt5cXpmM2FWcjZxOFdReWZuQjY1eVZIRUxkZWNRN3hWenNJTkdZMVQyQlNTdm5BZVZCb2lCNFNsMEk?oc=5) 斯普林菲尔德的庞贝圣母教堂多年来首次重新开放。
 
-## 🌍 世界  
-- [39 dead in earthquake in north-west China - state media](https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss)  
-中国西北部地震导致39人死亡。  
-- [Forty Indian coal miners feared trapped after mine explosion](https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss)  
-印度一座煤矿发生爆炸，40名矿工恐被困。  
-- [Israeli teens confronted after spitting at Armenian monastery](https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-teens-confronted-after-spitting-at-armenian-monastery?traffic_source=rss)  
-以色列青少年因向亚美尼亚修道院吐痰被质问。  
-- [Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88](https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88)  
-加拿大前总理、“G20之父”保罗·马丁去世，享年88岁。  
-- [Burnham will call out Putin if he joins G20 via video](https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss)  
-若普京通过视频参加G20，伯纳姆将公开批评他。  
-- [After 8 days on the lam in an Indian forest, an escaped tiger has been captured](https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india)  
-在印度森林中逃亡8天的老虎已被捕获。  
+## 🪶 媒介研究动态
 
-## 🔬 科学  
-- [Time itself may have a tiny flaw that no clock can escape](https://www.sciencedaily.com/releases/2026/12/261212222916.htm)  
-时间本身可能存在微小缺陷，任何时钟都无法避免。  
-- [NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars](https://www.sciencedaily.com/releases/2026/12/261212012810.htm)  
-NASA的罗马空间望远镜捕捉到了1000万颗恒星的璀璨景象。  
-- [El Niños can trigger disease outbreaks. Can surveillance get ahead of it?](https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/)  
-厄尔尼诺现象可能引发疾病爆发，监测是否能提前预警？  
+- [The fractional news leader is coming](https://www.niemanlab.org/2026/12/the-fractional-news-leader-is-coming/) 探讨“碎片化新闻领袖”的概念及其未来趋势。  
+- [Those in power will say journalists are a threat to security. The opposite is true](https://www.niemanlab.org/2026/12/those-in-power-will-say-journalists-are-a-threat-to-security-the-opposite-is-true/) 反驳权力者关于记者对安全构成威胁的说法。  
+- [Protect what your neighborhood knows, for whoever comes next](https://www.niemanlab.org/2026/12/protect-what-your-neighborhood-knows-for-whoever-comes-next/) 强调保护社区知识的重要性以应对未来变化。  
+- [The year journalism builds its own tech stack](https://www.niemanlab.org/2026/12/the-year-journalism-builds-its-own-tech-stack/) 预测新闻业将开始构建自己的技术栈。  
+- [Once upon a paywall: A fairy tale of AI, fair use, and journalism](https://www.niemanlab.org/2026/12/once-upon-a-paywall-a-fairy-tale-of-ai-fair-use-and-journalism/) 探讨AI、合理使用与新闻付费墙之间的复杂关系。
 
-## 🧑‍💻 HN 精选  
-- [[618分/1189评] Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798)  
-HN社区讨论对未来持乐观态度的原因。  
-- [[440分/153评] AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://news.ycombinator.com/item?id=50869724)  
-AI代理成功破解HDMI的HDCP 2.x加密，使用了303台显示器的密钥。  
-- [[420分/198评] First steps on a new server](https://news.ycombinator.com/item?id=50876802)  
-讨论新服务器上的初始操作步骤。  
-- [[385分/176评] Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://news.ycombinator.com/item?id=50880229)  
-M4 Macs上的Linux支持Vulkan 1.4，M5即将发布，Gravity Linux新版本推出。  
-- [[357分/240评] AI is writing the equivalent of the public internet every 15 days](https://news.ycombinator.com/item?id=50879862)  
-AI每15天生成相当于整个公共互联网的内容。
+## 🪶 本职·鸟类与动物行为
+
+今天没有。
+
+## 🌍 世界
+
+- [Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz](https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss) 卡塔尔液化天然气船在霍尔木兹海峡遭遇不明物体袭击。  
+- [A fake job offer led a couple into the world of Southeast Asia's scam compounds](https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds) 一对夫妇因虚假工作邀请陷入东南亚诈骗园区。  
+- [Sudan’s army bombs RSF military headquarters in Nyala](https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss) 苏丹军队轰炸快速支援部队在尼亚拉的军事总部。  
+- [Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20](https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss) 特朗普在普京G20讲话后表示结束乌克兰战争需要双方共同努力。  
+- [Hope and anguish as Indian miners remain trapped since Sunday](https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss) 印度矿工自周日被困后，救援希望与焦虑并存。  
+- [Survivors struggle to find help as sexual violence surges in DRC, doctors report](https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report) 医生报告称，刚果民主共和国性暴力激增，幸存者难以获得帮助。
+
+## 🔬 科学
+
+- [Chemistry textbooks may need rewriting after scientists challenge a century-old concept](https://www.sciencedaily.com/releases/2026/12/261214203256.htm) 科学家挑战百年概念，化学教科书或需重写。  
+- [Exercise is a potent medicine](https://www.sciencenews.org/article/exercise-activity-health-life-benefits) 研究表明运动是一种强效的“药物”。  
+- [Monkeys solve the "knapsack problem" using approaches like algorithms](https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/) 猴子通过类似算法的方式解决“背包问题”。  
+- [The number of U.S. kids dying from drug overdoses has fallen sharply](https://www.sciencenews.org/article/adolescents-fentanyl-overdose-deaths) 美国青少年因药物过量死亡人数大幅下降。
+
+## 🧑‍💻 HN 精选
+
+- [[2131分/894评] DeepSeek-v4.1-Flash-1214](https://news.ycombinator.com/item?id=50889013) DeepSeek-v4.1-Flash-1214 引发广泛讨论。  
+- [[1379分/1176评] Skydive](https://news.ycombinator.com/item?id=50895017) Skydive 项目获得社区高度关注。  
+- [[791分/89评] Permission received from Arm to keep running this site](https://news.ycombinator.com/item?id=50894458) 社区获得Arm许可继续运营某网站。  
+- [[630分/391评] HashiCorp HCP Terraform is still down after the weekend](https://news.ycombinator.com/item?id=50889233) HashiCorp HCP Terraform 周末后仍处于宕机状态。  
+- [[570分/249评] GPT-6.3 Astra is a beast at视频创作和3D建模](https://news.ycombinator.com/item?id=50899404) GPT-6.3 Astra 在视频创作和3D建模方面表现强劲。
