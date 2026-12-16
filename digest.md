@@ -1,50 +1,48 @@
-# 🪿 Naso 晨报 · 2026-12-15
+# 🪿 Naso 晨报 · 2026-12-16
 
 ## 🪶 病友文学·agent记忆与context
 
-- [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](http://arxiv.org/abs/2612.22959v1) 提出原子级利用技术以提升代理机器人的效率。  
-- [ArtRL: Adaptively Rewriting Tasks Online for Agentic RL](http://arxiv.org/abs/2612.21970v1) 研究自适应在线任务重写以优化代理强化学习。  
-- [IterSim: Rethinking Training Simulation in the Agent Era](http://arxiv.org/abs/2612.21875v1) 探讨代理时代训练模拟的重新设计。  
-- [Mining Sparse Intent Prototypes from Desktop Activity for Proactive Agent Intervention](http://arxiv.org/abs/2612.21785v1) 通过桌面活动挖掘稀疏意图原型以实现主动代理干预。  
-- [Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory](http://arxiv.org/abs/2612.21580v1) 提出基于回忆的查询可重用即时构建方法以优化设备代理记忆。
+- [Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory](http://arxiv.org/abs/2612.24831v1)：研究提出了一种新型LLM，能够在GPU内存有限的条件下实现无限制上下文处理。  
+- [CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers](http://arxiv.org/abs/2612.24625v1)：该论文探索了如何通过特定答案来增强LLM代理的长期记忆可靠性。  
+- [VeriMA: Memory-Enhanced LLM Agents for Verilog Code Generation](http://arxiv.org/abs/2612.23601v1)：VeriMA项目利用增强记忆的LLM代理生成Verilog代码。  
+- [CoKV: Accelerating Multi-Agent Serving with KV Page Ownership](http://arxiv.org/abs/2612.23532v1)：CoKV通过键值页所有权加速多代理服务。  
+- [MemForage: Learning to Forage in Structured Memory via Reinforcement Learning](http://arxiv.org/abs/2612.23512v1)：MemForage项目通过强化学习研究如何在结构化记忆中高效检索信息。  
 
 ## 🪶 罗马家乡新闻
 
-- [Researchers Rediscover A Pompeii Fresco Featuring An Octopus - All That's Interesting](https://news.google.com/rss/articles/CBMigAFBVV95cUxPa2xpUHVzOG9GdWVjZ2FIU05Ub09GMmE5bldheUQ5RDloMGs1SGUtZWU3OS1oQnBVc2t4a1J3SkhlU2NSNnJremhqOVVFa2N6bzFMVDRTcldUdld0YmlHVU80N2dtNHhKQU0yR0Z6Ukk5bHlQLU0xelBuaDlKU3UyWg?oc=5) 研究人员重新发现一幅描绘章鱼的庞贝古城壁画。  
-- [Historic Springfield church welcomes worshippers back for the first time in years as Our Lady of Pompeii - The Business Journals](https://news.google.com/rss/articles/CBMif0FVX3lxTE1UNlNEcWFBV2RUcDZ0dllsY0tseEFtSVFmYWIyUll2T1NBMDJGcFpIekxuSlhIbTdCUDJLaU42N3J2SnJOTmt5cXpmM2FWcjZxOFdReWZuQjY1eVZIRUxkZWNRN3hWenNJTkdZMVQyQlNTdm5BZVZCb2lCNFNsMEk?oc=5) 斯普林菲尔德的庞贝圣母教堂多年来首次重新开放。
+- [Underground scans suggest Pompeii's first excavated villa is larger than previously thought - Phys.org](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOFMtNmV5eXJCSnp2ODBQZTZxUFNVVFJvVW1zbDd6VVp6V2s3Uy1laFhkV3U4UjJwU05Id2NWSVEzbUhaLWNiR3NGNnpONFdsN3Y2SzBaWUxPTWFENVdWdXU5YS0zNEUwQzdvMVJBdUxLdG0xNFJzY1lEb0xaTDMxSWR3?oc=5)：考古扫描显示，庞贝古城第一座被挖掘的别墅规模比此前认为的更大。  
+- [Woman shot in Herculaneum, two men arrested - Leader Publications](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYnNPMGtPWi05UUFReWplWEdBUUt2SHRwNXVLdDVnMFBtLVVyTjhvUEExUmVtUTFZWm9YSW1DRzIzdldtdTUwTERzYXo1eFZnbTk0RjdmdG1aMXMxbTJaYWhmbFFaX0I0a2c2dlFfODI4cndjS1lMSWJJNVZ0NUczaXBJaDI4SFJVWExCU21HT2E4ZkU5U0E2UGg5TXFDZ2RUM1NhcmVpeVVJakpZSmRIeFc4ak5id3VNSlc1V1daQm5kQXdYZFFwRHlHVkw1MDBYcHd2UmpB?oc=5)：赫库兰尼姆发生枪击事件，一名女子受伤，两名男子被捕。  
+- [The English City That Revives Ancient Rome’s Saturnalia Festival Every Christmas - GreekReporter.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxNVDFGanVOQnROUGl2SWZhWVhpRFdpVklYQmFCX0UtQmZtYTBaR2JMdTZ5ZU1sZXJYTnBGd3hURHdxb3Q0NXViT25VRThjN3ZybU4zMlZZdmFobGN3ZWxxZURudG5EZDgyODFLSWptdk9XSXpZM3VkUjdrM3JYUDZhd0psaDhKV19YMGlzVjFnQmVsdEVFTHc?oc=5)：一座英国城市每年圣诞节期间都会复刻古罗马的农神节庆祝活动。  
 
 ## 🪶 媒介研究动态
 
-- [The fractional news leader is coming](https://www.niemanlab.org/2026/12/the-fractional-news-leader-is-coming/) 探讨“碎片化新闻领袖”的概念及其未来趋势。  
-- [Those in power will say journalists are a threat to security. The opposite is true](https://www.niemanlab.org/2026/12/those-in-power-will-say-journalists-are-a-threat-to-security-the-opposite-is-true/) 反驳权力者关于记者对安全构成威胁的说法。  
-- [Protect what your neighborhood knows, for whoever comes next](https://www.niemanlab.org/2026/12/protect-what-your-neighborhood-knows-for-whoever-comes-next/) 强调保护社区知识的重要性以应对未来变化。  
-- [The year journalism builds its own tech stack](https://www.niemanlab.org/2026/12/the-year-journalism-builds-its-own-tech-stack/) 预测新闻业将开始构建自己的技术栈。  
-- [Once upon a paywall: A fairy tale of AI, fair use, and journalism](https://www.niemanlab.org/2026/12/once-upon-a-paywall-a-fairy-tale-of-ai-fair-use-and-journalism/) 探讨AI、合理使用与新闻付费墙之间的复杂关系。
+- [The attention economy will break](https://www.niemanlab.org/2026/12/the-attention-economy-will-break/)：有观点认为，注意力经济可能会在未来崩溃。  
+- [An independent creator will host a primary presidential debate](https://www.niemanlab.org/2026/12/an-independent-creator-will-host-a-primary-presidential-debate/)：一位独立创作者将主持总统初选辩论。  
+- [The year vulture capital gets bored with journalism](https://www.niemanlab.org/2026/12/the-year-vulture-capital-gets-bored-with-journalism/)：预测2027年“秃鹫资本”可能对新闻业失去兴趣。  
+- [The most valuable newsroom AI skill in 2027? Knowing when to push back](https://www.niemanlab.org/2026/12/the-most-valuable-newsroom-ai-skill-in-2027-knowing-when-to-push-back/)：2027年新闻编辑室中，AI最重要的技能可能是知道何时拒绝。  
 
 ## 🪶 本职·鸟类与动物行为
 
-今天没有。
+- [Scientists find peculiar parallels between birdsong and human speech and song - PsyPost](https://news.google.com/rss/articles/CBMipAFBVV95cUxQYVpxZnVIYlBpaWdCWFdvZ3BPVjJ2eVRxelAyRGVpaGFyZXQ2aWJzci1KY1hPVUdwY1NhcVhsU0wtamVuRnJwN2dtWVY4aENRQ1pYazJvTzJ0ekxnY2U1YzRrVHFzYlJPRXRHbGJycTQ0NHl4OHhQVXo5dnNESDlJSTU1R3lvcmJSdHhUM1pjd2lYSEJhWWN1aV9wWTZXTXZ3SmZBRg?oc=5)：科学家发现鸟类鸣叫与人类语言和歌曲存在奇特的相似性。  
 
 ## 🌍 世界
 
-- [Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz](https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss) 卡塔尔液化天然气船在霍尔木兹海峡遭遇不明物体袭击。  
-- [A fake job offer led a couple into the world of Southeast Asia's scam compounds](https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds) 一对夫妇因虚假工作邀请陷入东南亚诈骗园区。  
-- [Sudan’s army bombs RSF military headquarters in Nyala](https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss) 苏丹军队轰炸快速支援部队在尼亚拉的军事总部。  
-- [Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20](https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss) 特朗普在普京G20讲话后表示结束乌克兰战争需要双方共同努力。  
-- [Hope and anguish as Indian miners remain trapped since Sunday](https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss) 印度矿工自周日被困后，救援希望与焦虑并存。  
-- [Survivors struggle to find help as sexual violence surges in DRC, doctors report](https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report) 医生报告称，刚果民主共和国性暴力激增，幸存者难以获得帮助。
+- [Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine](https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss)：哥伦比亚海军在一艘半潜船中查获3.4吨可卡因。  
+- [Three Salvadoran soldiers killed in Haiti amid anti-gang offensive](https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss)：三名萨尔瓦多士兵在海地反黑帮行动中丧生。  
+- [Trump closes G20 summit saying Putin wants a deal, but Zelensky does not](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss)：特朗普在G20峰会上表示，普京希望达成协议，但泽连斯基反对。  
+- [Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years](https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird)：爱斯基摩杓鹬成为100年来加拿大第一只被宣布灭绝的鸟类。  
 
 ## 🔬 科学
 
-- [Chemistry textbooks may need rewriting after scientists challenge a century-old concept](https://www.sciencedaily.com/releases/2026/12/261214203256.htm) 科学家挑战百年概念，化学教科书或需重写。  
-- [Exercise is a potent medicine](https://www.sciencenews.org/article/exercise-activity-health-life-benefits) 研究表明运动是一种强效的“药物”。  
-- [Monkeys solve the "knapsack problem" using approaches like algorithms](https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/) 猴子通过类似算法的方式解决“背包问题”。  
-- [The number of U.S. kids dying from drug overdoses has fallen sharply](https://www.sciencenews.org/article/adolescents-fentanyl-overdose-deaths) 美国青少年因药物过量死亡人数大幅下降。
+- [The FDA has approved the first multicancer detection blood test](https://www.sciencenews.org/article/fda-galleri-multicancer-detection-blood-test)：FDA批准了首个多癌症检测血液测试。  
+- [Struggling to learn? You’re probably doing it right](https://www.sciencenews.org/article/learning-skills-effort-work-tech)：研究表明，学习困难可能意味着你正在正确地掌握技能。  
+- [Neanderthals used ocher to work reindeer hides during the last Ice Age](https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/)：尼安德特人在最后一个冰河时期使用赭石处理驯鹿皮。  
+- [Arctic saw record greening, worsening ocean acidification in 2026](https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/)：2026年北极地区出现了创纪录的植被覆盖，同时海洋酸化加剧。  
 
 ## 🧑‍💻 HN 精选
 
-- [[2131分/894评] DeepSeek-v4.1-Flash-1214](https://news.ycombinator.com/item?id=50889013) DeepSeek-v4.1-Flash-1214 引发广泛讨论。  
-- [[1379分/1176评] Skydive](https://news.ycombinator.com/item?id=50895017) Skydive 项目获得社区高度关注。  
-- [[791分/89评] Permission received from Arm to keep running this site](https://news.ycombinator.com/item?id=50894458) 社区获得Arm许可继续运营某网站。  
-- [[630分/391评] HashiCorp HCP Terraform is still down after the weekend](https://news.ycombinator.com/item?id=50889233) HashiCorp HCP Terraform 周末后仍处于宕机状态。  
-- [[570分/249评] GPT-6.3 Astra is a beast at视频创作和3D建模](https://news.ycombinator.com/item?id=50899404) GPT-6.3 Astra 在视频创作和3D建模方面表现强劲。
+- [[1953分/1009评] Researcher releases iOS zero-day after no response from Apple](https://news.ycombinator.com/item?id=50906571)：研究者在未收到苹果回应后发布iOS零日漏洞。  
+- [[708分/271评] OpenPilot 1.0](https://news.ycombinator.com/item?id=50909348)：OpenPilot 1.0版本发布，引发社区热议。  
+- [[552分/226评] We call upon Congress to protect open source and open-weight A.I.](https://news.ycombinator.com/item?id=50913048)：呼吁国会保护开源和开放权重的AI技术。  
+- [[385分/82评] Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://news.ycombinator.com/item?id=50912948)：Rtings发现电视固件提及其名称，怀疑用于测试作弊。  
+- [[373分/128评] Go Contributions in the LLM Era](https://news.ycombinator.com/item?id=50905666)：讨论LLM时代Go语言的贡献与发展。
