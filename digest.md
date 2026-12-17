@@ -1,42 +1,23 @@
-# 🪿 Naso 晨报 · 2026-12-16
+# 🪿 Naso 晨报 · 2026-12-17
 
 ## 🪶 病友文学·agent记忆与context  
-- 一项研究探讨了对话式ASR中的实体记忆问题，尝试通过自省式方法改进系统表现。[链接](http://arxiv.org/abs/2612.23471v1)  
+[MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning](http://arxiv.org/abs/2612.27067v1) 研究了如何通过强化学习提升开放视觉网络代理的性能。[KG-Based Memory of Intervention Scenarios and Decisions for Agents Assisting Industrial Maintenance](http://arxiv.org/abs/2612.26456v1) 提出了一种基于知识图谱的干预场景和决策记忆系统，用于工业维护辅助代理。[AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents](http://arxiv.org/abs/2612.25601v1) 介绍了一个用于评估自主AI代理安全性的可重复基准。[From Code to Weights: LLM-Assisted Synthesis of Programmable Neural Circuits for Cloud Resource Management](http://arxiv.org/abs/2612.25465v1) 探讨了通过大语言模型辅助合成可编程神经电路以优化云资源管理。[Learning Latent Specifications from Structural Peers](http://arxiv.org/abs/2612.25449v1) 提出了一种从结构同伴中学习潜在规格的方法。
 
 ## 🪶 罗马家乡新闻  
-- MIT团队从庞贝古城中汲取灵感，试图通过考古数据重建罗马历史。[链接](https://news.google.com/rss/articles/CBMiakFVX3lxTE84TktrS3VmcWQzTXBabVVQaGNscFdSLURTQnNlTXJKWTZmTkkweUFLUWtRaExjaXBLUFFuaGUxQkdnUzZFRzJraDJTT1VoeG5yOHhTUkdoR0p0R2pldml2dnlnNjZhRlF0VGc?oc=5)  
-- 考古扫描显示，西塞罗别墅的墙壁仍在庞贝地表下半米处保存完好。[链接](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ0cxNWR0MG13dGRTQm5fc2w1em5fMzNFMTY2VVRCTG9VZnR5aEJ5TTl2ZlFjSEF5bnd1Vi01WHByZVpJVkhveG8wY3ZWczUtdFVhRjRUbUhHbGYyMC1NN0pzTXY4X2RKQ0theWhrUUhPUWdfODNUWVJYVy11MUpJbGZfVUktZF9OMGc?oc=5)  
-- 被维苏威火山掩埋的古罗马卷轴可能即将揭开其秘密。[链接](https://news.google.com/rss/articles/CBMib0FVX3lxTE93OXdtYXZGcmpwOUtHa3diWW1KV0E3ZVVuNzhMdjJpVVFEQl9IVXRpNkVUY3IwU1NpLUs0eTV3MnBhXzJUUXI5azVTdWRIZmptai02NS1HV2t6a2hnc2NDTlptRXBIb3Znb0xYMjdlQQ?oc=5)  
-- 庞贝古城中发现的一幅古希腊神话壁画令人惊叹。[链接](https://news.google.com/rss/articles/CBMiogFBVV95cUxPOUxzMy0zNmhEU1A3SnM0MEZUdDBsMW5IQUljRDFiei1xeUZXMXhVNndjY1pmT3BxamdUVkI3eGpfLXM2SWY3SEdPU2s1VUstWGZCU2RGcEc2OVNBc096VDNKS2d1WXBMY1FpS0dCckF4akZneEhLVmMycURGaWZKaXYyajd0NmJDcFR2NXBuSzR2XzRvWVB1R0NNQVR6UjZycFE?oc=5)  
-- 2026年圣诞节期间，庞贝古城将开放夜间考古游览活动。[链接](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYl96cGdkMUtaU2x0MVVNbXJ1UDVIRjNrNUxKMm11RmhRRzVTRElmaTNpZ2ZnV1lacDkyYnhVMzk2U29EZlRnTXNybmRTVzZ6OW5VNkJVZmZnSkJRU2JLWllxbC1TQmlObmxGdklKQVZFT3VQYkxFVkREMHczYy1VcTN6ZXpfRl8ySklNT1BvYmNjMTA?oc=5)  
+_今日无大新闻，以下为头部刊物近况：_  
+[New find at Pompeii may reveal details of ancient Mediterranean diet - Euronews.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNlc4RWxpMG9aZGJILW13WkRiRE93RkppZjJ4Yjd5U0hDa2RBZXFEcGY3c1pWYlV0a05JWDQzV3JfTkM3ckdTSkZ0UW5rSzJYQkFmZ240RUdBcVNjajhpWmlvTTZ5Ql83akxQSC1kYkppMmFYTFBxdjkwYVRDeWFIX2Jkem1ZNHFUQ0xRRlRMZmY1TENBa2hneWN1cTZZdExYczB6N3ZHcXhkWlBnR0s3dmpDTXhzZWp2OC1JTnB2ZlFvRVVo?oc=5) 庞贝古城的新发现可能揭示古代地中海饮食的细节。[A Nearly 2,000-Year-Old Pompeii Villa Thought to Have Collapsed May Be Largely Intact Beneath Farmland - Discover Magazine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLWF3TWttbW1YcE5JSktTb1pBbXJvZVNoc2dxSzMwbGVCbm5RdEZuUnRwb3p1cWFPT0RJNS0xNzhwTHAyaGtrX1NoY1F5UXNyeFVwMGtuNlJUbTE2MUF1el9memlOMU9ZS2xvX0d0WGFtQl9hUlVULXJHWlQ3b2hOLWdvSTlRTnlqX3dYaGNJVWMybnRLeG16MFpWbFd0UXd6Z3Q3NEZNYkpNQll0YUI2SEJDMzEwWTVVM0lDSXQyZFV1YS1MelE0ZFFtTGE4TDBQRzZLem4tSUQ?oc=5) 一座近2000年前的庞贝别墅被认为已倒塌，但可能在农田下大部分保存完好。[What Daily Life Looked Like Before Vesuvius Ruined Pompeii - TheCollector](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KZExuYXFqTEI1XzROQjRSVmttWHlnZFpsX1lobThnSW03TlVBeVh3VTJYbU1GdUR2VUxWd1lHbG1uQktiSjFDWmxhaW5rRmVEYlIzTENQVTBOLXVY?oc=5) 维苏威火山毁灭庞贝古城前，当地居民的日常生活是怎样的？
 
 ## 🪶 媒介研究动态  
-- 未来新闻的透明度问题引发讨论：读者是否能清楚知道新闻来源？[链接](https://www.niemanlab.org/2026/12/youll-know-the-news-but-will-you-know-who-reported-it/)  
-- 专家预测，读者可能对AI驱动的新闻机构持抵制态度。[链接](https://www.niemanlab.org/2026/12/readers-will-reject-ai-pilled-news-orgs/)  
-- 最有价值的内容往往无法被简单总结。[链接](https://www.niemanlab.org/2026/12/the-best-things-cant-be-summarized/)  
-- “智能钱包”可能为新闻业开辟新的市场。[链接](https://www.niemanlab.org/2026/12/agentic-wallets-will-open-a-new-market-for-journalism/)  
-- 呼吁记者不再将民主衰退视为旁观者运动。[链接](https://www.niemanlab.org/2026/12/journalists-stop-treating-democratic-backsliding-as-a-spectator-sport/)  
+[Fact-checkers get the AI programmer treatment](https://www.niemanlab.org/2026/12/fact-checkers-get-the-ai-programmer-treatment/) 探讨事实核查员如何获得AI程序员的待遇。[Journalists will rethink the categories of “liberal” and “the left”](https://www.niemanlab.org/2026/12/journalists-will-rethink-the-categories-of-liberal-and-the-left/) 记者将重新思考“自由派”和“左派”的分类。[The year newsrooms lawyer up or get lawyered](https://www.niemanlab.org/2026/12/the-year-newsrooms-lawyer-up-or-get-lawyered/) 新闻编辑部在今年或将聘请律师，或被律师盯上。[Let’s build a corporation for public-spirited AI](https://www.niemanlab.org/2026/12/lets-build-a-corporation-for-public-spirited-ai/) 建议建立一个致力于公共利益的AI公司。[Disinformation reporters can take a break from their beat](https://www.niemanlab.org/2026/12/disinformation-reporters-can-take-a-break-from-their-beat/) 虚假信息报道记者或可暂时放下他们的报道任务。
 
 ## 🪶 本职·鸟类与动物行为  
-今天没有。  
+[From Dinosaurs To Owls : The Evolutionary History Of Leg Feathers Over 170 Million Years Revealed - Study](https://www.i24news.tv/en/news/israel/technology-science/artc-from-dinosaurs-to-owls-the-evolutionary-history-of-leg-feathers-over-170-million-years-revealed-study) 一项研究揭示了腿部羽毛从恐龙到猫头鹰在1.7亿年间的进化历史。
 
 ## 🌍 世界  
-- 以色列空袭在叙利亚导致四名联合国维和人员丧生。[链接](https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss)  
-- 教皇利奥在与以色列总统通话中对加沙和西岸局势表示关切。[链接](https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss)  
-- 明尼苏达州寻求逮捕一名移民局官员，其被指控与Alex Pretti的死亡有关。[链接](https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss)  
-- 尼泊尔称，三名联合国维和人员在叙利亚南部被以色列炮击身亡。[链接](https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss)  
-- 英国外交官呼吁公开联合国关于阿联酋在苏丹内战中角色的报告。[链接](https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war)  
-- 印度一个喜马拉雅村落中布满“鬼屋”，引发关注。[链接](https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses)  
+[ICC issues arrest warrants for two Venezuelan officials over alleged crimes](https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss) 国际刑事法院因涉嫌犯罪向两名委内瑞拉官员发出逮捕令。[Nigeria suffers nationwide blackout after grid collapses twice in 24 hours](https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss) 尼日利亚国家电网24小时内两次崩溃，全国陷入停电。[Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO](https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship) 马克·卡尼因未披露与Telesat CEO的友谊被罚款100加元。[Five countries to receive first ever payouts from UN climate fund](https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss) 五个国家将首次获得联合国气候基金的赔付。[Israel's new government condemned for advancing plans for 3,000 settler homes](https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss) 以色列新政府因推进3000套定居点住房计划而受到谴责。[Venezuela’s Nicolás Maduro returns to US court to press immunity claim](https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court) 委内瑞拉的尼古拉斯·马杜罗重返美国法庭，继续主张豁免权。
 
 ## 🔬 科学  
-- 一种新型超导体在接近零摄氏度的温度下仍能工作。[链接](https://www.sciencenews.org/article/superconductor-zero-degrees-celsius)  
-- 幸运的土壤样品中发现了对抗结核病的强效抗生素。[链接](https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb)  
-- 一些小行星自转速度极快，理论上应该自毁，但却未发生。[链接](https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/)  
-- 14.6万年前的发现揭示了古代人类的隐藏智慧。[链接](https://www.sciencedaily.com/releases/2026/12/261216061748.htm)  
+[Excitement and career anxiety were mixed at a major AI conference](https://www.sciencenews.org/article/ai-conference-report-neurips-anxious) 在一场重要的AI会议上，兴奋与职业焦虑并存。[For a galactic getaway, build a stellar engine](https://www.sciencenews.org/article/stellar-engine-galactic-getaway-space) 星际旅行可以通过建造恒星发动机实现。[Science Corp. is making a "living" brain implant](https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/) Science Corp.正在制造一种“活体”脑植入物。[Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant](https://www.sciencedaily.com/releases/2026/12/261216074049.htm) 科学家发现一种奇特北极微生物，它像动物一样进食，却像植物一样固碳。
 
 ## 🧑‍💻 HN 精选  
-- Anna's Archive 的终结引发热议。[链接](https://news.ycombinator.com/item?id=50924202)  
-- Gemini Titanium 项目引发技术社区广泛讨论。[链接](https://news.ycombinator.com/item?id=50921547)  
-- AI攻击工具正在对技术债务施加压力。[链接](https://news.ycombinator.com/item?id=50914441)  
-- Google在FTC和解协议中同意支付10亿美元，并允许学校选择退出AI模式。[链接](https://news.ycombinator.com/item?id=50921426)  
-- 浏览器中实时渲染的WebGL 2体积云技术令人惊艳。[链接](https://news.ycombinator.com/item?id=50917360)
+[[2312分/934评] Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) 加拿大刚刚通过了破坏隐私的C-22法案，多家企业正因此离开该国。[[1603分/455评] Own Your Phone](https://news.ycombinator.com/item?id=50925154) 呼吁用户掌控自己的手机。[766分/162评] Windscribe Is Leaving Canada](https://news.ycombinator.com/item?id=50926931) Windscribe因隐私问题决定离开加拿大。[615分/140评] Bill C-22's passage is a generational mistake](https://news.ycombinator.com/item?id=50936183) C-22法案的通过被视为一代人的错误。[580分/243评] Linux privilege escalation on every kernel from v4.20](https://news.ycombinator.com/item?id=50928210) Linux内核从v4.20起存在权限提升漏洞。
