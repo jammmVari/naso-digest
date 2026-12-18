@@ -1,23 +1,43 @@
-# 🪿 Naso 晨报 · 2026-12-17
+# 🪿 Naso 晨报 · 2026-12-18
 
 ## 🪶 病友文学·agent记忆与context  
-[MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning](http://arxiv.org/abs/2612.27067v1) 研究了如何通过强化学习提升开放视觉网络代理的性能。[KG-Based Memory of Intervention Scenarios and Decisions for Agents Assisting Industrial Maintenance](http://arxiv.org/abs/2612.26456v1) 提出了一种基于知识图谱的干预场景和决策记忆系统，用于工业维护辅助代理。[AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents](http://arxiv.org/abs/2612.25601v1) 介绍了一个用于评估自主AI代理安全性的可重复基准。[From Code to Weights: LLM-Assisted Synthesis of Programmable Neural Circuits for Cloud Resource Management](http://arxiv.org/abs/2612.25465v1) 探讨了通过大语言模型辅助合成可编程神经电路以优化云资源管理。[Learning Latent Specifications from Structural Peers](http://arxiv.org/abs/2612.25449v1) 提出了一种从结构同伴中学习潜在规格的方法。
+- [DuplexKV](http://arxiv.org/abs/2612.29415v1) 研究了全双工语音模型中的 KV 缓存驱逐机制。  
+- [Building Agentic Inference Platforms](http://arxiv.org/abs/2612.29155v1) 探讨了存储在大模型推理平台中的作用。  
+- [From Relevance to Utility](http://arxiv.org/abs/2612.29115v1) 提出了基于 LLM Agent 的“元宝搜索”框架，试图从相关性转向实用性。  
+- [MemDirector](http://arxiv.org/abs/2612.29028v1) 提出了一种基于实例条件策略的路由机制，用于自适应长期记忆管理。  
 
 ## 🪶 罗马家乡新闻  
-_今日无大新闻，以下为头部刊物近况：_  
-[New find at Pompeii may reveal details of ancient Mediterranean diet - Euronews.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNlc4RWxpMG9aZGJILW13WkRiRE93RkppZjJ4Yjd5U0hDa2RBZXFEcGY3c1pWYlV0a05JWDQzV3JfTkM3ckdTSkZ0UW5rSzJYQkFmZ240RUdBcVNjajhpWmlvTTZ5Ql83akxQSC1kYkppMmFYTFBxdjkwYVRDeWFIX2Jkem1ZNHFUQ0xRRlRMZmY1TENBa2hneWN1cTZZdExYczB6N3ZHcXhkWlBnR0s3dmpDTXhzZWp2OC1JTnB2ZlFvRVVo?oc=5) 庞贝古城的新发现可能揭示古代地中海饮食的细节。[A Nearly 2,000-Year-Old Pompeii Villa Thought to Have Collapsed May Be Largely Intact Beneath Farmland - Discover Magazine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLWF3TWttbW1YcE5JSktTb1pBbXJvZVNoc2dxSzMwbGVCbm5RdEZuUnRwb3p1cWFPT0RJNS0xNzhwTHAyaGtrX1NoY1F5UXNyeFVwMGtuNlJUbTE2MUF1el9memlOMU9ZS2xvX0d0WGFtQl9hUlVULXJHWlQ3b2hOLWdvSTlRTnlqX3dYaGNJVWMybnRLeG16MFpWbFd0UXd6Z3Q3NEZNYkpNQll0YUI2SEJDMzEwWTVVM0lDSXQyZFV1YS1MelE0ZFFtTGE4TDBQRzZLem4tSUQ?oc=5) 一座近2000年前的庞贝别墅被认为已倒塌，但可能在农田下大部分保存完好。[What Daily Life Looked Like Before Vesuvius Ruined Pompeii - TheCollector](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KZExuYXFqTEI1XzROQjRSVmttWHlnZFpsX1lobThnSW03TlVBeVh3VTJYbU1GdUR2VUxWd1lHbG1uQktiSjFDWmxhaW5rRmVEYlIzTENQVTBOLXVY?oc=5) 维苏威火山毁灭庞贝古城前，当地居民的日常生活是怎样的？
+- [Ancient Roman Art and Adolescence](https://news.google.com/rss/articles/CBMijwFBVV95cUxQclJPaDFzU2NnWlgxTWRLMi1tRlREMFdCTVNaYTdPemxURDFCU0pjb1RmZDZ0ZG5zaFZIRVNqVG1DTjBTZHlKa3ktbXMtUmF1T3M4M1ZkSHhjOElNWkYtWGlDcVkyOWxJOHl3MVBHNlFfaGFTb21jZ0lKYnVZZU5CWTU4Zk8tVFNhenVNNHJBZw?oc=5) 一部年度佳片聚焦古罗马艺术与青少年题材。  
+- [New Dallas Museum of Art exhibit](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZmdnZWtWSnJBWG1YRnEwTVZneXQ1ZjdZUk90d193cGwwaGFydElyVk5kOWlteVR5QV9td25wNFF2UTl6dC1jZmh5djR2VVZ1NHNxZWp3bGZjWHlrZXVXbzlxel92YnVpM1drTy1vR0JQb1ltQVNQWUZUR0dFcTZsRzVTb0VGQ1BoTEE?oc=5) 达拉斯艺术博物馆新展览展示了庞贝古城的文物。  
+- [Geophysical Survey Reveals New Information](https://news.google.com/rss/articles/CBMisAFBVV95cUxPNkZUdnIyb0NTc3Y3UXBOajV2YlRoelBSYWQyc0pIZGVDeEVtN0J1d2dEUzFHMEZvMTY4QTJ3OUhvaXRzUWtIX3RXUXhtOVQ3WmtJbDZkdXlBTVc1YjlzZVNKcHBralEtTGgzOC0yMGx1NXVETXNWT0dwTHMwcGdyZTNKVjljekhnZmdkc3VSUDI3US1qdDAyOVJjSFRQdTdSN2FPX3BKTjNrVDZ3ZjZWdg?oc=5) 地球物理调查揭示庞贝古城西塞罗别墅的新信息。  
 
 ## 🪶 媒介研究动态  
-[Fact-checkers get the AI programmer treatment](https://www.niemanlab.org/2026/12/fact-checkers-get-the-ai-programmer-treatment/) 探讨事实核查员如何获得AI程序员的待遇。[Journalists will rethink the categories of “liberal” and “the left”](https://www.niemanlab.org/2026/12/journalists-will-rethink-the-categories-of-liberal-and-the-left/) 记者将重新思考“自由派”和“左派”的分类。[The year newsrooms lawyer up or get lawyered](https://www.niemanlab.org/2026/12/the-year-newsrooms-lawyer-up-or-get-lawyered/) 新闻编辑部在今年或将聘请律师，或被律师盯上。[Let’s build a corporation for public-spirited AI](https://www.niemanlab.org/2026/12/lets-build-a-corporation-for-public-spirited-ai/) 建议建立一个致力于公共利益的AI公司。[Disinformation reporters can take a break from their beat](https://www.niemanlab.org/2026/12/disinformation-reporters-can-take-a-break-from-their-beat/) 虚假信息报道记者或可暂时放下他们的报道任务。
+- [The boss has to use the bot](https://www.niemanlab.org/2026/12/the-boss-has-to-use-the-bot/) 探讨老板使用机器人的必要性。  
+- [2027 will see a slew of young audience strategies](https://www.niemanlab.org/2026/12/2027-will-see-a-slew-of-young-audience-strategies-and-many-may-fail/) 预测 2027 年针对年轻观众的策略将大量涌现，但许多可能失败。  
+- [Local TV news can work independent and online](https://www.niemanlab.org/2026/12/well-see-if-local-tv-news-can-work-independent-and-online/) 尝试探索本地电视新闻独立在线运作的可能性。  
+- [News orgs’ cybersecurity gets tested](https://www.niemanlab.org/2026/12/news-orgs-cybersecurity-gets-tested/) 新闻机构的网络安全正面临考验。  
+- [Fact-checkers must evolve](https://www.niemanlab.org/2026/12/when-fake-can-be-true-and-real-can-be-false-fact-checkers-must-evolve/) 假即真、真即假的时代，事实核查者必须进化。  
 
 ## 🪶 本职·鸟类与动物行为  
-[From Dinosaurs To Owls : The Evolutionary History Of Leg Feathers Over 170 Million Years Revealed - Study](https://www.i24news.tv/en/news/israel/technology-science/artc-from-dinosaurs-to-owls-the-evolutionary-history-of-leg-feathers-over-170-million-years-revealed-study) 一项研究揭示了腿部羽毛从恐龙到猫头鹰在1.7亿年间的进化历史。
+今天没有。  
 
 ## 🌍 世界  
-[ICC issues arrest warrants for two Venezuelan officials over alleged crimes](https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss) 国际刑事法院因涉嫌犯罪向两名委内瑞拉官员发出逮捕令。[Nigeria suffers nationwide blackout after grid collapses twice in 24 hours](https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss) 尼日利亚国家电网24小时内两次崩溃，全国陷入停电。[Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO](https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship) 马克·卡尼因未披露与Telesat CEO的友谊被罚款100加元。[Five countries to receive first ever payouts from UN climate fund](https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss) 五个国家将首次获得联合国气候基金的赔付。[Israel's new government condemned for advancing plans for 3,000 settler homes](https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss) 以色列新政府因推进3000套定居点住房计划而受到谴责。[Venezuela’s Nicolás Maduro returns to US court to press immunity claim](https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court) 委内瑞拉的尼古拉斯·马杜罗重返美国法庭，继续主张豁免权。
+- [Israel returns Palestinian teenagers’ bodies](https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss) 以色列数月后将巴勒斯坦青少年遗体归还。  
+- [UK mosques warned to stay vigilant](https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss) 英国清真寺收到炸弹威胁，警方提醒保持警惕。  
+- [At least 15 migrants dead](https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss) 至少 15 名移民在意大利岛屿附近船只触礁身亡。  
+- [German states back commission](https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss) 德国多个州支持成立委员会，评估是否禁止极右翼政党 AfD。  
+- [U.N. chief António Guterres bids farewell](https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres) 联合国秘书长古特雷斯离职，称对世界现状深感忧虑。  
+- [Data centers boom in Brazil](https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas) 巴西数据中心蓬勃发展，部分民众担心其对气候的影响。  
 
 ## 🔬 科学  
-[Excitement and career anxiety were mixed at a major AI conference](https://www.sciencenews.org/article/ai-conference-report-neurips-anxious) 在一场重要的AI会议上，兴奋与职业焦虑并存。[For a galactic getaway, build a stellar engine](https://www.sciencenews.org/article/stellar-engine-galactic-getaway-space) 星际旅行可以通过建造恒星发动机实现。[Science Corp. is making a "living" brain implant](https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/) Science Corp.正在制造一种“活体”脑植入物。[Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant](https://www.sciencedaily.com/releases/2026/12/261216074049.htm) 科学家发现一种奇特北极微生物，它像动物一样进食，却像植物一样固碳。
+- [We could really use Carl Sagan today](https://www.sciencenews.org/article/astronomer-carl-sagan-champion-science) 今天依然需要卡尔·萨根这样的科学倡导者。  
+- [Why Does Nature Rhyme?](https://www.quantamagazine.org/why-does-nature-rhyme-20261218/) 探讨自然界中为何存在“韵律”现象。  
+- [Energy drinks may raise kids’ blood pressure](https://www.sciencenews.org/article/energy-drinks-kids-sales-ban-caffeine) 能量饮料可能增加儿童血压，销售禁令的效果存疑。  
+- [Australian frog’s color-shifting superpower](https://www.sciencedaily.com/releases/2026/12/261215075930.htm) 澳大利亚蛙类拥有隐藏的变色超能力。  
 
 ## 🧑‍💻 HN 精选  
-[[2312分/934评] Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) 加拿大刚刚通过了破坏隐私的C-22法案，多家企业正因此离开该国。[[1603分/455评] Own Your Phone](https://news.ycombinator.com/item?id=50925154) 呼吁用户掌控自己的手机。[766分/162评] Windscribe Is Leaving Canada](https://news.ycombinator.com/item?id=50926931) Windscribe因隐私问题决定离开加拿大。[615分/140评] Bill C-22's passage is a generational mistake](https://news.ycombinator.com/item?id=50936183) C-22法案的通过被视为一代人的错误。[580分/243评] Linux privilege escalation on every kernel from v4.20](https://news.ycombinator.com/item?id=50928210) Linux内核从v4.20起存在权限提升漏洞。
+- [[1569分/371评] Mistral 5 Nano and Flash](https://news.ycombinator.com/item?id=50940325) Mistral 5 Nano 和 Flash 引发热议。  
+- [[996分/587评] Goodbye Electron: Native desktop and web on Rune](https://news.ycombinator.com/item?id=50936753) Rune 或将取代 Electron，实现原生桌面和网页开发。  
+- [[858分/310评] Unshredding the Epstein Files](https://news.ycombinator.com/item?id=50930817) 埃普斯坦档案“碎纸重组”技术引关注。  
+- [[681分/241评] The Hacker News community in your city](https://news.ycombinator.com/item?id=50947153) Hacker News 本地社区建设成为热门话题。  
+- [[575分/167评] Long Live Anna's Archive](https://news.ycombinator.com/item?id=50951237) 安娜档案馆的长久存续引发支持。
