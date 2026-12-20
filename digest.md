@@ -1,33 +1,38 @@
-# 🪿 Naso 晨报 · 2026-12-19
+# 🪿 Naso 晨报 · 2026-12-20
 
-## 🪶 病友文学·agent记忆与context  
-- Project Alicization的技术报告详细介绍了ALICE的构建，这是一个具备长期记忆和情感表达能力的模块化AI伴侣。[查看原文](http://arxiv.org/abs/2612.28911v1)  
+## 🪶 病友文学·agent记忆与context
 
-## 🪶 罗马家乡新闻  
-- 《La Gradiva》在庞贝灰烬中寻找美与绝望，展现了独特的历史视角。[查看原文](https://news.google.com/rss/articles/CBMixgFBVV95cUxQeUlzTEFVT0h3UUlZbFBfRTE1MlZ5cVR6VVRMcGFBSHJfUXpWeW0wZURQemRNUkRvNDZxNndKNWdBUUN6SE91TGxOaW0wSUNZLWFCZWRfM19sN2tlV19xblNJclRta1RJb1pnWlFUeFN1c2ZWYkVrc28xaGdLMmpkWmREUk5KYU84bUFqQUsyUUVkQnBCWWJPNFJia3Nha19nSUdlbktzQ2ZoeFJscPoc5)  
+今天没有。
 
-## 🪶 媒介研究动态  
-- 流亡媒体将测试新闻是否能像汇款一样传回原籍地。[查看原文](https://www.niemanlab.org/2026/12/exiled-media-will-test-whether-news-can-travel-home-as-a-remittance/)  
+## 🪶 罗马家乡新闻
 
-## 🪶 本职·鸟类与动物行为  
-- 鸟类迁徙与人类节日旅程之间的关联成为研究热点。[查看原文](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQlJpVWlWY05ySWVzazRNSHlHSmVJNmk4c2F1c0JLMnUzTUREd0FpaGx0a1FYc1U5Z3Rtcm5kcmZaVEVIbU5rUHoxMHRZc2Zscnl6VFJ6RWFmNEc5RlRKaDNIRTBVQjJTSEdhVWtqVHBWMnhkOEdMTWVRS2dTQUVPQTh4NTZSMDhMTm9tM2hyUFpBZw?oc=5)  
+- 古罗马曾有恶搞礼物，卡图卢斯就收到过一个。[Ancient Rome had gag gifts, and Catullus got one](https://news.google.com/rss/articles/CBMilAFBVV95cUxONXdIeVJzZDBrY2xkSXNqRWxtamJPbkpIWVN4Yk56N3lqRUdjQnN4SnJQbjY0djBNdF81dU5XdzA3QUNJMzhaakNuU3pnTnBHbndObmFsMTFtMGtHaExSRnduNXBmTWV4WFlUX196UVdGeXNBN0RYaW9LR0tIU0l0RGN1LXVrTExIX3pXSDFMNjIwQVky?oc=5)
 
-## 🌍 世界  
-- 以色列空袭黎巴嫩南部造成两人死亡，联合国维和部队计划撤离。[查看原文](https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss)  
-- 罗马尼亚指责俄罗斯在其水域袭击三艘货船。[查看原文](https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss)  
-- 悉尼将于2027年主办威廉王子的Earthshot环保奖。[查看原文](https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss)  
-- 肯尼亚寡妇因财产被亲属剥夺而无法哀悼。[查看原文](https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya)  
-- 里约海滩的“零容忍”行动被指针对黑人和贫困人群。[查看原文](https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people)  
+## 🪶 媒介研究动态
 
-## 🔬 科学  
-- 蜜蜂精液中发现对抗致命寄生虫的秘密武器。[查看原文](https://www.sciencedaily.com/releases/2026/12/261217005639.htm)  
-- 化学家将空气中的二氧化碳转化为可回收塑料。[查看原文](https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/)  
-- 这种绿色发光的木质项链利用了生物发光木材的特点。[查看原文](https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/)  
-- 白尾鹿可能帮助鲁道夫拉动圣诞老人的雪橇。[查看原文](https://www.sciencenews.org/article/white-tailed-deer-rudolph-santa-uv)  
+今天没有。
 
-## 🧑‍💻 HN 精选  
-- Anna's Archive的种子群分类引发热议。[查看原文](https://news.ycombinator.com/item?id=50955002)  
-- Gemini Helium项目获得广泛关注。[查看原文](https://news.ycombinator.com/item?id=50953587)  
-- Anthropic的Rattle语言成为讨论焦点。[查看原文](https://news.ycombinator.com/item?id=50953345)  
-- Wix因域名转移问题引发争议。[查看原文](https://news.ycombinator.com/item?id=50962809)  
-- Muse Glimmer 1.5版本发布。[查看原文](https://news.ycombinator.com/item?id=50957517)
+## 🪶 本职·鸟类与动物行为
+
+- 一位研究者在痛苦的一年中发现了鸟鸣的秘密语言。[Discovering birdsong's secret language during my painful year](https://news.google.com/rss/articles/CBMiW0FVX3lxTE13YU15ZXJxZm5vVVpIbkJmZG9xcTlfZkZxR052Q1RmM1JMQlVWcVl2eWw4OGU2YUhuYldZNXB1Z0Zlcl9HM3VZMkZZLXRGUU1DQm9tZk1qQTlMcHM?oc=5)
+- Sterling Infrastructure 宣布以 4.05 亿美元收购 Birdsong Construction。[Sterling Infrastructure Announces $405 Million Birdsong Construction Acquisition](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSEZwVEUxMHdFaUdUcWZsSmtUdjRXOEtweWs1V2hVeTg4RVUwRW1XcDRGNkpGNE9LVDh3VFVqajByMGxrZkVTNnc3c1IxbVliUFNPTzkxMFYzemNsY0NXa0VacHh6cFlybHVzVVlNWnEwcERLRGN3TjR6UnFSdjd4TVhReUV4WUdyVEtJZVBZZWFCdDhvWDRoaDFhMVplaGp6Z25sZkQ1SkNXMnozYW9wYV9xV090RUNYNVNzTjdzOWVySUpxSWNTdXRmWlFpZGdSUWRGdmtUUVpIYXFJRU92bE11LV9RTkRuNU9PLVNPQmljUQ?oc=5)
+
+## 🌍 世界
+
+- 加沙第四名婴儿因严寒死亡。[Fourth baby dies from severe cold in Gaza](https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss)
+- 数万名真主党支持者在贝鲁特市中心举行大规模抗议。[Tens of thousands of Hezbollah supporters stage mass protest in central Beirut](https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss)
+- 乌克兰称克里米亚大桥遭新袭击，铁路交通中断。[Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says](https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss)
+- 教皇欢迎古巴释放囚犯和乌克兰停火的圣诞倡议。[Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine](https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine)
+- 一名在加拿大被禁止行医的医生如何在佛罗里达获得执照？[How did a doctor banned from practicing medicine in Canada get licensed in Florida?](https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida)
+
+## 🔬 科学
+
+- 2026 年的极端高温和风暴原因何在？厄尔尼诺只是其中一部分。[What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.](https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/)
+
+## 🧑‍💻 HN 精选
+
+- Anthropic 正成为科学自由的最大威胁之一。[Anthropic is becoming one of the greatest threats to scientific freedom](https://news.ycombinator.com/item?id=50965083)
+- Opus 5.5 拒绝运行任何“生物相关”代码。[Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)
+- 不要支付 Claude API 费用。[Don't pay Claude API rates](https://news.ycombinator.com/item?id=50971112)
+- 在你的网站上屏蔽 Anthropic 流量。[Block Anthropic traffic from your websites](https://news.ycombinator.com/item?id=50976255)
+- 盲人是如何写代码的？[What code looks like when you're blind](https://news.ycombinator.com/item?id=50965110)
