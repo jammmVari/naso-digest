@@ -1,46 +1,22 @@
-# 🪿 Naso 晨报 · 2026-12-21
+# 🪿 Naso 晨报 · 2026-12-22
 
-## 🪶 病友文学·agent记忆与context
+## 🪶 病友文学·agent记忆与context  
+多项研究探索大语言模型（LLM）代理的记忆与上下文优化：BranchMem通过共享页池提升分支数据库读取效率[\[链接\]](http://arxiv.org/abs/2612.35121v1)，ZipBack提出无损KV压缩与写回机制[\[链接\]](http://arxiv.org/abs/2612.34404v1)，Co-Optimizing优化LLM代理间KV缓存迁移的计算与网络[\[链接\]](http://arxiv.org/abs/2612.34363v1)，MemVista关注LLM推荐代理的领域适应性记忆进化[\[链接\]](http://arxiv.org/abs/2612.34311v1)，RepeatMem则解决长时程记忆中的范围完整检索问题[\[链接\]](http://arxiv.org/abs/2612.34253v1)。  
 
-- [Obligo](http://arxiv.org/abs/2612.30793v1) 提出了一种通过恢复义务服务混合 LLM agent 的方法。
-- [Learning to Resist Poisoned Memories](http://arxiv.org/abs/2612.30670v1) 探讨了如何抵御中毒记忆的实证分析。
-- [Etak](http://arxiv.org/abs/2612.30218v1) 提出了一种结合进化联想记忆和代理驾驭的通用导航方法。
-- [IMPRINT](http://arxiv.org/abs/2612.30095v1) 重新思考了长期对话 agent 记忆的检索机制。
-- [AffectLedger](http://arxiv.org/abs/2612.30089v1) 提出了一种保存情感证据并重建 LLM agent 纵向上下文的方法。
+## 🪶 罗马家乡新闻  
+佛罗里达杰克逊维尔的庞贝圣母天主教堂举行剪彩仪式[\[链接\]](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWFc5SEJ4LUVWUF9teldoN0pXUzZjWWRLQmJPb09sUkIxaEw0WkRMc1c0bFFoZzhaWkh5MUlmdUVlQThGWjJicUxTNDFuT0JfN21qLTB3LUlVNzBvanFSMmRZbUNPTDVyTTJhV3NaSGxrajhORmc4ZHNDVnB6Y0NlSUVMenhkUll5dW9CNjRuS1FVSHJzUllwbURLd1NnLVd0cHNlZFE2X1N1b2VNWjEyNUpkd0RMM1NKTFk3X05BaVhNOS0wUTZlc0t6SGF4X29Ga2E3X216aC1PMi1ocVNONTh6QkpkeGs?oc=5)。  
 
-## 🪶 罗马家乡新闻
+## 🪶 媒介研究动态  
+今天没有。  
 
-- 文章探讨了博洛尼亚香肠中的肉类成分 [What Kind Of Meat Is Actually In Bologna ?](https://www.aol.com/articles/kind-meat-actually-bologna-124500000.html)。
-- MIKE 与 Max B 发布了一首新单曲，为新专辑预热 [MIKE & Max B Release A Little More Ahead Of New Album](https://allhiphop.com/breeding-ground/mike-max-b-a-little-more-new-album-december-21/)。
+## 🪶 本职·鸟类与动物行为  
+鸟类学研究表明，蓝松鸦能模仿红尾鹰的叫声，可能是为了警告同伴或驱赶竞争者[\[链接\]](https://news.google.com/rss/articles/CBMilwJBVV95cUxQTmZOSDVkbmV5enVacWZveUMwOURZaEQzU1VyV1dTM000YXVhLWZYb3g2S2Qzdng5anpWWW85cXpFSzFqQkIzOWNqX2w0WEFyR1c2bWZUc2NqQUVQUVQ0NDZxS1UwbTFtRmljZFJmckpJNkRFT00wczFfNVU3cXB3Q0NyY05HajJnUUxlR3BEcE1IZ2xLOTFWOFpwSXNpTkZreDIzX2ZlOEkwM3BNWUVqM0pkVEM0U1BiVnc5X2FIcWFkVW9zTlRkemVoMzlMLS1QaUdOQWIxTWxNMTQ3NVp0X0dWWkdybi1YMG5iWVMwQ0R3OFR5UFlqYmtHcjRIZ2VhUWRtQ0FLRmw0eHp0Y1VvT3dNV2tFX2M?oc=5)。  
 
-## 🪶 媒介研究动态
+## 🌍 世界  
+马拉多纳医疗团队的六名成员被判对促成其死亡负有责任[\[链接\]](https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss)。英国可能因阿根廷对福克兰群岛的“经济战争”而否决其加入贸易协议[\[链接\]](https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands)。  
 
-今天没有。
+## 🔬 科学  
+研究发现霓虹脂鲤鱼细胞可被转化为微型激光器[\[链接\]](https://www.sciencenews.org/article/neon-tetra-fish-cells-lasers-light)。斯坦福科学家发现一种可能逆转衰老迹象的海鲜[\[链接\]](https://www.sciencedaily.com/releases/2026/12/261221061308.htm)。1972年密封的月球岩石显示出与地球不同的化学特征[\[链接\]](https://www.sciencedaily.com/releases/2026/12/261222065140.htm)。  
 
-## 🪶 本职·鸟类与动物行为
-
-- Sterling 将以 4.05 亿美元收购 Birdsong，预计这将为 2027 年的增长提供催化剂 [Sterling to Acquire Birdsong for $405M: A Growth Catalyst for 2027?](https://news.google.com/rss/articles/CBMipAFBVV95cUxOSU0ySmsxWTFiZnFla1c4elpyN2gzNUt2MS1walllNkZIUll4dGNkOUlNbnNoSGFqWnlQRHBZSzk3LUY3akZXbTdscVd0aW5COTI2am9neFc0VVlENE5laE0tZEI3dEVsZkdMUWpyYXozVkVUYWJKTzJjUnFYdDloVkRRZW5sU0dkaHJ2V3dIcGdqZ0FhZFNkeXFzVGRyZVhRLU1DZA?oc=5)。
-
-## 🌍 世界
-
-- 美国对英国巴勒斯坦行动组织的四名成员实施旅行限制 [US issues travel restrictions on four members of UK-based Palestine Action](https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss)。
-- 苏丹幸存者返回城镇，指控快速支援部队在水中投毒 [Survivors return to Sudan town amid allegations of RSF water poisoning](https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss)。
-- 两只北极熊在冰岛罕见出现后被击毙 [Two polar bears killed in Iceland after rare sighting in country](https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss)。
-- 乌克兰人在俄罗斯空袭中生活被彻底颠覆 [Ukrainians in 'tormented city' see life upended by Russian strikes](https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss)。
-- 埃及流行音乐之王 Mohamed Mounir 去世，享年 72 岁 [King of Egyptian pop Mohamed Mounir dies aged 72](https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies)。
-- Anglo American 矿场的有毒物质泄漏导致智利河流环境危机 [Anglo American mine’s toxic spill into Chilean river creates environmental crisis](https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile)。
-
-## 🔬 科学
-
-- 科学家可能发现了宇宙第一批恒星的星团 [We may have spotted a cluster of the Universe's first stars](https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/)。
-- 一项标志性假设的否定让计算机科学家感到震惊 [Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/)。
-- 遵循健康建议可能需要每天 22 小时，谁有这么多时间？ [Following health tips can take up to 22 hours daily. Who has that?](https://www.sciencenews.org/article/follow-health-tips-take-22-hours-daily)。
-- 音乐剧《Galileo》短暂地将科学搬上百老汇舞台 [“Galileo” briefly brought science to Broadway](https://www.sciencenews.org/article/galileo-musical-science-broadway-review)。
-
-## 🧑‍💻 HN 精选
-
-- [Not a great way for paying back what you learned from others](https://news.ycombinator.com/item?id=50988103) （1259 分/527 评）。
-- [Unexpected goal drift during use of an internal model](https://news.ycombinator.com/item?id=50982847) （544 分/575 评）。
-- [Pi Roam](https://news.ycombinator.com/item?id=50993391) （450 分/132 评）。
-- [OpenAI Voyager](https://news.ycombinator.com/item?id=50990681) （446 分/342 评）。
-- [There's currently no reason to use Fable 5.2 or Opus 5.5](https://news.ycombinator.com/item?id=50994244) （430 分/237 评）。
+## 🧑‍💻 HN 精选  
+Claude被指拒绝完成用户自网站的XSS审计[\[链接\]](https://news.ycombinator.com/item?id=51002442)。DeepSeek定价可能促使Anthropic影响政府监管[\[链接\]](https://news.ycombinator.com/item?id=51000839)。用户讨论是否需要非AI的HN首页[\[链接\]](https://news.ycombinator.com/item?id=51004044)。
