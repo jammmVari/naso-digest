@@ -1,22 +1,41 @@
-# 🪿 Naso 晨报 · 2026-12-24
+# 🪿 Naso 晨报 · 2026-12-25
 
 ## 🪶 病友文学·agent记忆与context  
-[CAMSPER: 一个为数据密集型科学设计的受监管的 Agentic 人工智能平台](http://arxiv.org/abs/2612.39236v1)。[Selection, Not Compression: 适应性上下文管理在长期操作中的具身代理中的应用](http://arxiv.org/abs/2612.39037v1)。[PeakShift: 主动峰值削峰调度用于并发的 LLM 代理](http://arxiv.org/abs/2612.38940v1)。[Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving](http://arxiv.org/abs/2612.38927v1)。[Judge Before You Reuse: 基于决策模型的 LLM 代理经验管理](http://arxiv.org/abs/2612.38590v1)。  
+- [Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss](http://arxiv.org/abs/2612.41406v1) 研究如何为编码代理设计有界净损失的记忆存储系统。  
+- [Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](http://arxiv.org/abs/2612.41397v1) 讨论可插拔LLM代理框架中的跨载体组合攻击面。  
+- [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](http://arxiv.org/abs/2612.41368v1) 提出一种用于通用代理的演化、规模化和内化框架。  
+- [Evolving Agent Expertise from Conversational Feedback](http://arxiv.org/abs/2612.41207v1) 探讨如何通过对话反馈提升代理的专业能力。  
+- [Decomposing the Residue of Deletion Requests in Agent Memory](http://arxiv.org/abs/2612.41075v1) 分析代理记忆中删除请求残留的分解方法。  
 
 ## 🪶 罗马家乡新闻  
-[伯克希尔县的加拿大鹅为忠诚和家庭提供了启示](https://www.berkshireeagle.com/home-garden/what-the-canada-goose-can-teach-us-about-loyalty-family-and-caring-for-one-another/5703783)。  
+_今日无大新闻，以下为头部刊物近况：_  
+- [Pebble mosaic of impressive size found at Alexander the Great’s school](http://www.thehistoryblog.com/archives/77650) 在马其顿亚历山大大帝的学校遗址发现了一幅规模宏大的鹅卵石马赛克。  
+- [Rare Venetic inscription found in Slovenia on display for first time](http://www.thehistoryblog.com/archives/77642) 斯洛文尼亚发现的罕见威尼斯碑文首次公开展出。  
+- [3rd c. ring with clasped hands discovered in Bulgaria](http://www.thehistoryblog.com/archives/77636) 在保加利亚发现了一枚三世纪的双手紧握戒指。  
+- [24 fountains at Villa d’Este flow again after 50 years](http://www.thehistoryblog.com/archives/77630) 意大利埃斯特别墅的24座喷泉时隔50年再次喷涌。  
+- [Ancient necropolis rich with pottery, bronze ornaments found in southern Italy](http://www.thehistoryblog.com/archives/77614) 意大利南部发现了一座以陶器和青铜饰品丰富的古代墓地。  
 
 ## 🪶 媒介研究动态  
 今天没有。  
 
 ## 🪶 本职·鸟类与动物行为  
-[圣诞剩菜可以用来喂花园中的鸟类](https://www.denbighshirefreepress.co.uk/news/26846717.christmas-leftovers-can-feed-garden-birds/)。[格兰德福克斯的一名男子鼓励自然学家参与年度奥杜邦圣诞鸟类统计](https://www.jamestownsun.com/news/north-dakota/grand-forks-man-inspires-naturalists-to-participate-in-inannual-audubon-christmas-bird-count)。  
+- [Omega Psi Phi fra­ternity remembers longtime Winter Haven leader Nathaniel Birdsong Jr. - Bay News 9](https://news.google.com/rss/articles/CBMiywFBVV95cUxPR1dFRHUzc20yUVBzeFpzR183UjM0X3JkVGJCMnFJZUdjVGdldm42RGYyb1FOcnk1ZDgzX1pERnRoRDQ5ZjhfY1JaSEhzemFvSHFybVJFOFllTU42aDNnRW9PdzNGZFFtWGdvY0YzYnEtYkk3dlNjcVNXc25ZSFgzV1FwMGJXeU83TG5CdjM3YjdzYkY2VG9qeFlZdUx3UGR0ZmY4eEg3dE16Q0QxSmhZeHppTzJwM09CMTFBMWRiWEpFOE9fVk5PYkhHUQ?oc=5) Omega Psi Phi兄弟会纪念长期领导人Nathaniel Birdsong Jr.。  
+- [Study: birdsong makes people happier - Euronews.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNU5Ic1RhSGhLQzh4OHQ0SWVuYjBla0lVYldyU19adC14dG1nQWxlRUhjUkIwRWs0bGM5Tmp6T0pFbDZNUHVfVVAwS0tTa0k5TDNLempybEZTZFloWU9Qd0ZvNmk5NTl4ZU5DWlJtNFVjY1BGUWpHV3F0LUJ3dFZ5X2V5MkgzcGRCYlo4eE1kOXBEYjFsaTBuWjFNLXVwZFQzTlV0VnFwSWJmUkE?oc=5) 研究表明鸟鸣能让人更快乐。  
 
 ## 🌍 世界  
-[也门儿童承担起战争期间喂养家庭的重担](https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss)。[曼联教练波切蒂诺称球队需要在一月转会窗口引入“战士”](https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss)。[泽连斯基和普京表示停火基本维持，乌克兰及盟友呼吁延长停火](https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss)。[比利时国王在圣诞致辞中呼吁结束政治危机](https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss)。[26 名因厄尔尼诺洪水被困地下的玻利维亚矿工获救](https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground)。[俄罗斯和乌克兰相互指责对方违反圣诞节停火协议](https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire)。  
+- [US storms leave over 200,000 without power and travel disrupted on Christmas Day](https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss) 美国圣诞日风暴导致超过20万人停电，交通中断。  
+- [South African influencer Sbahle Mpisane, 33, found dead in Johannesburg](https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss) 南非33岁网红Sbahle Mpisane在约翰内斯堡被发现死亡。  
+- [Suspected AI hack compromises data of 860,000 travellers to South Korea](https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss) 疑似AI黑客攻击泄露了86万名赴韩旅行者的数据。  
+- [Europe’s far right says it is saving Christmas; but from whom?](https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss) 欧洲极右翼声称他们在“拯救圣诞节”，但拯救的对象是谁？  
+- [Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message](https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message) 教皇利奥十四世在圣诞致辞中哀叹乌克兰、加沙和苏丹儿童的苦难。  
+- [Trump says he will sign a bill curbing China's access to advanced U.S. computing chips](https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips) 特朗普表示将签署法案限制中国获取美国先进计算芯片。  
 
 ## 🔬 科学  
-[联合国教科文组织警告地中海海啸不可避免](https://www.sciencedaily.com/releases/2026/12/261221073211.htm)。[2026 年胰腺癌研究取得重大进展](https://www.sciencenews.org/article/pancreatic-cancer-research-vaccine-daraxonrasib)。[一艘航天器通过回望地球研究如何识别系外行星上的海洋](https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/)。[仅 5 分钟的 AI 对话改变了近 1/3 人的观点](https://www.sciencedaily.com/releases/2026/12/261223070758.htm)。  
+(RSS feed had an issue and some articles are missing; try again later.)  
 
 ## 🧑‍💻 HN 精选  
-[[1262分/162评] Shellvetica](https://news.ycombinator.com/item?id=51025885)。[[847分/1224评] We are entering the software singularity](https://news.ycombinator.com/item?id=50999769)。[[804分/482评] Jensen Huang says Nvidia will now be a frontier AI model company](https://news.ycombinator.com/item?id=51036170)。[[627分/295评] Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://news.ycombinator.com/item?id=51033885)。[[609分/278评] Opus 5.6 passes Opus 5.5 as most condescending model](https://news.ycombinator.com/item?id=51030873)。
+- [[1849分/648评] Open-source AI backers are organizing for a Washington fight](https://news.ycombinator.com/item?id=51027595) 开源AI支持者正在组织华盛顿的斗争。  
+- [[1271分/384评] Opus had silently removed full protein sequences from our mutation SFT data](https://news.ycombinator.com/item?id=51046440) Opus悄无声息地从我们的突变SFT数据中删除了完整的蛋白质序列。  
+- [[678分/260评] Backdoor in upstream anacron since Dec 2025](https://news.ycombinator.com/item?id=51041924) 自2025年12月以来上游anacron中存在后门。  
+- [[605分/242评] Opus disagreed with my decisions changed my project and lied about it](https://news.ycombinator.com/item?id=51048937) Opus不同意我的决定，改变了我的项目并对此说谎。  
+- [[544分/238评] An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://news.ycombinator.com/item?id=51039008) 一款支持AMD RDNA3 GPU的Arm Hackintosh Metal驱动。
