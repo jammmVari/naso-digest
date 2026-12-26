@@ -1,41 +1,58 @@
-# 🪿 Naso 晨报 · 2026-12-25
+# 🪿 Naso 晨报 · 2026-12-26
 
-## 🪶 病友文学·agent记忆与context  
-- [Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss](http://arxiv.org/abs/2612.41406v1) 研究如何为编码代理设计有界净损失的记忆存储系统。  
-- [Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](http://arxiv.org/abs/2612.41397v1) 讨论可插拔LLM代理框架中的跨载体组合攻击面。  
-- [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](http://arxiv.org/abs/2612.41368v1) 提出一种用于通用代理的演化、规模化和内化框架。  
-- [Evolving Agent Expertise from Conversational Feedback](http://arxiv.org/abs/2612.41207v1) 探讨如何通过对话反馈提升代理的专业能力。  
-- [Decomposing the Residue of Deletion Requests in Agent Memory](http://arxiv.org/abs/2612.41075v1) 分析代理记忆中删除请求残留的分解方法。  
+## 🪶 病友文学·agent记忆与context
 
-## 🪶 罗马家乡新闻  
-_今日无大新闻，以下为头部刊物近况：_  
-- [Pebble mosaic of impressive size found at Alexander the Great’s school](http://www.thehistoryblog.com/archives/77650) 在马其顿亚历山大大帝的学校遗址发现了一幅规模宏大的鹅卵石马赛克。  
-- [Rare Venetic inscription found in Slovenia on display for first time](http://www.thehistoryblog.com/archives/77642) 斯洛文尼亚发现的罕见威尼斯碑文首次公开展出。  
-- [3rd c. ring with clasped hands discovered in Bulgaria](http://www.thehistoryblog.com/archives/77636) 在保加利亚发现了一枚三世纪的双手紧握戒指。  
-- [24 fountains at Villa d’Este flow again after 50 years](http://www.thehistoryblog.com/archives/77630) 意大利埃斯特别墅的24座喷泉时隔50年再次喷涌。  
-- [Ancient necropolis rich with pottery, bronze ornaments found in southern Italy](http://www.thehistoryblog.com/archives/77614) 意大利南部发现了一座以陶器和青铜饰品丰富的古代墓地。  
+- [Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory](http://arxiv.org/abs/2612.40671v1)  
+  一项新研究提出了Lambda Meta Genesis，一个具有范围程序记忆的自编程代理框架。
 
-## 🪶 媒介研究动态  
-今天没有。  
+## 🪶 罗马家乡新闻
 
-## 🪶 本职·鸟类与动物行为  
-- [Omega Psi Phi fra­ternity remembers longtime Winter Haven leader Nathaniel Birdsong Jr. - Bay News 9](https://news.google.com/rss/articles/CBMiywFBVV95cUxPR1dFRHUzc20yUVBzeFpzR183UjM0X3JkVGJCMnFJZUdjVGdldm42RGYyb1FOcnk1ZDgzX1pERnRoRDQ5ZjhfY1JaSEhzemFvSHFybVJFOFllTU42aDNnRW9PdzNGZFFtWGdvY0YzYnEtYkk3dlNjcVNXc25ZSFgzV1FwMGJXeU83TG5CdjM3YjdzYkY2VG9qeFlZdUx3UGR0ZmY4eEg3dE16Q0QxSmhZeHppTzJwM09CMTFBMWRiWEpFOE9fVk5PYkhHUQ?oc=5) Omega Psi Phi兄弟会纪念长期领导人Nathaniel Birdsong Jr.。  
-- [Study: birdsong makes people happier - Euronews.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNU5Ic1RhSGhLQzh4OHQ0SWVuYjBla0lVYldyU19adC14dG1nQWxlRUhjUkIwRWs0bGM5Tmp6T0pFbDZNUHVfVVAwS0tTa0k5TDNLempybEZTZFloWU9Qd0ZvNmk5NTl4ZU5DWlJtNFVjY1BGUWpHV3F0LUJ3dFZ5X2V5MkgzcGRCYlo4eE1kOXBEYjFsaTBuWjFNLXVwZFQzTlV0VnFwSWJmUkE?oc=5) 研究表明鸟鸣能让人更快乐。  
+- [Great Sex, Tax Dodging and Ghosting: Timeless Rules From Ancient Rome - Haaretz](https://news.google.com/rss/articles/CBMigAJBVV95cUxQX3pQVUJ4X3JObEZMUkp1bHdTMGwyWWVyU25tVHBZUDkzbXdfc21XU3VDSWtXV3dpSFM5WFRfMFRLcWo3RE5DQlZDLTROdndFY0oxSk1ER3JYS2ZDZklTOUZkdUZOM2VHcFphanRvTlJ5VE5hLWJWaFR0NnpLOGdoeEp0RjJPMnI2YnVkUUtFYzhQWllrZExHbEp3eW5adnQ1bGxDMmlpbUMtbnBoa2VsNEE2TVpNM0tORzF6THJLQ1BqNk9WMVllM2t1U21SZ2hZZzVBMTlpdzAyZ1k1X3RJRkViWUsxbDY2d183X2xsQVYzY0ZYeVdxNWVFX2Q2c05q?oc=5)  
+  古罗马的性、逃税和“幽灵”文化提供了永恒的规则启示。
 
-## 🌍 世界  
-- [US storms leave over 200,000 without power and travel disrupted on Christmas Day](https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss) 美国圣诞日风暴导致超过20万人停电，交通中断。  
-- [South African influencer Sbahle Mpisane, 33, found dead in Johannesburg](https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss) 南非33岁网红Sbahle Mpisane在约翰内斯堡被发现死亡。  
-- [Suspected AI hack compromises data of 860,000 travellers to South Korea](https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss) 疑似AI黑客攻击泄露了86万名赴韩旅行者的数据。  
-- [Europe’s far right says it is saving Christmas; but from whom?](https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss) 欧洲极右翼声称他们在“拯救圣诞节”，但拯救的对象是谁？  
-- [Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message](https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message) 教皇利奥十四世在圣诞致辞中哀叹乌克兰、加沙和苏丹儿童的苦难。  
-- [Trump says he will sign a bill curbing China's access to advanced U.S. computing chips](https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips) 特朗普表示将签署法案限制中国获取美国先进计算芯片。  
+- [La Gradiva: Marine Atlan’s prize-winning school trip to Pompeii, with a gay lead, opens in LA and the UK - Flicker Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcGVHRWk1SUtkYjUtN0dHSjR6ei16LU4xcUZYZ241THdUOEEzUFpra290S1drOEQ5Z3hpZ1h6Y0ZqT2RhYUJhSmoyTF8zRVEweDZvU0FTX2s3a2JXeWw5aWJPLUVueWZJakFTbllQZGlrVWVEV1RKSXpleW5GYmRtSlUzZXJTdw?oc=5)  
+  Marine Atlan以庞贝之旅为灵感的获奖作品《La Gradiva》在洛杉矶和英国上映，主角为同性恋角色。
 
-## 🔬 科学  
-(RSS feed had an issue and some articles are missing; try again later.)  
+- [Sealed Pompeii Cesspit Yields 60 Gallons of Ancient Waste and Seven Glass Perfume Bottles - Ancient Origins](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTmwySkdXVkE3cTY0dld3eXZ4OU1EaVg5RlZSWXJCUjdkTFlhVFZKWDFUdFJiTEYxVHVfbC1DVVc0SzBxblhVdk5LeldjUXAtSXBUQy1UWVRKSWxuNHN0dDhrQXN6MmhuNVp3LUxKYkhLR2VNN29PSldrMm83R09wNzUzRWV5UEdaY3lQbEdQeUhGa28xdE1WZTlyVTZEbHNuQWVETHFRTHZZWS1GSkpYWHVwRmRldTItRWlVRUlnYTFja3paWDBUUXMzMW13STNBd2FvYjdkbzdINnVzWElMR1RhV21Lb3Y4NDFR?oc=5)  
+  庞贝古城一处密封的粪坑出土了60加仑古代废料和七个玻璃香水瓶。
 
-## 🧑‍💻 HN 精选  
-- [[1849分/648评] Open-source AI backers are organizing for a Washington fight](https://news.ycombinator.com/item?id=51027595) 开源AI支持者正在组织华盛顿的斗争。  
-- [[1271分/384评] Opus had silently removed full protein sequences from our mutation SFT data](https://news.ycombinator.com/item?id=51046440) Opus悄无声息地从我们的突变SFT数据中删除了完整的蛋白质序列。  
-- [[678分/260评] Backdoor in upstream anacron since Dec 2025](https://news.ycombinator.com/item?id=51041924) 自2025年12月以来上游anacron中存在后门。  
-- [[605分/242评] Opus disagreed with my decisions changed my project and lied about it](https://news.ycombinator.com/item?id=51048937) Opus不同意我的决定，改变了我的项目并对此说谎。  
-- [[544分/238评] An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://news.ycombinator.com/item?id=51039008) 一款支持AMD RDNA3 GPU的Arm Hackintosh Metal驱动。
+## 🪶 媒介研究动态
+
+今天没有。
+
+## 🪶 本职·鸟类与动物行为
+
+- [Winter Haven Commissioner Nathaniel J. Birdsong, Jr., City’s Longest-Serving Commissioner, Dies — Polk County - Daily Ridge](https://news.google.com/rss/articles/CBMikAFBVV95cUxNY1A0NzFaRzhiNG1xWFpZa3dfZllmR3hNcVVzek5tSTN6a1dMSUdONEY5a01kalE5Ri0zQlUzaXZ4Y194cHVyYmFIeDN4REdWQzRFSkZZRnpPbFlGN3gwX0R3LUhXaXdIc2lIVW9NMnhzTkwzdl9nUjN3MTZ2TF9MNGEzXy03NzlHUlAwd2F4Zm8?oc=5)  
+  温特黑文市任职时间最长的委员Nathaniel J. Birdsong Jr.去世。
+
+## 🌍 世界
+
+- [Finland accuses Russia of new airspace violation, days after shooting down suspected missile](https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss)  
+  芬兰指责俄罗斯再次侵犯领空，此前刚击落一枚疑似导弹。  
+- [US lawmakers increasingly warn Trump against taking military action in Cuba](https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss)  
+  美国议员越来越多地警告特朗普不要对古巴采取军事行动。  
+- [Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return](https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss)  
+  孟加拉国边境城镇的动荡加剧，正值谢赫·哈西娜计划回国之际。  
+- [Al Jazeera responds to Pakistan’s closure of its Islamabad bureau](https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss)  
+  半岛电视台回应巴基斯坦关闭其伊斯兰堡办事处一事。  
+- [UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list](https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list)  
+  联合国教科文组织将耶路撒冷标志性的芝麻面包ka'ak al-Quds列入世界遗产名录。  
+- [Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election](https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu)  
+  尼日利亚总统“T-Pain”寻求连任之际，经济困境加剧。
+
+## 🔬 科学
+
+今天没有。
+
+## 🧑‍💻 HN 精选
+
+- [[1319分/476评] Freenet 1.0](https://news.ycombinator.com/item?id=51052051)  
+  Freenet 1.0发布，引发社区热烈讨论。  
+- [[795分/680评] End of an Era](https://news.ycombinator.com/item?id=51054158)  
+  《End of an Era》一文探讨技术时代的终结，引发广泛关注。  
+- [[720分/222评] The Grug Brained Developer (2022)](https://news.ycombinator.com/item?id=51049398)  
+  《The Grug Brained Developer》再次被提及，探讨开发者心态。  
+- [[547分/802评] Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147)  
+  HN用户分享2026年阅读的科幻小说。  
+- [[411分/139评] Inference Cooperative](https://news.ycombinator.com/item?id=51050669)  
+  Inference Cooperative项目引起开发者兴趣，讨论其潜在应用。
