@@ -1,20 +1,14 @@
-# 🪿 Naso 晨报 · 2026-12-26
+# 🪿 Naso 晨报 · 2026-12-27
 
 ## 🪶 病友文学·agent记忆与context
 
-- [Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory](http://arxiv.org/abs/2612.40671v1)  
-  一项新研究提出了Lambda Meta Genesis，一个具有范围程序记忆的自编程代理框架。
+今天没有。
 
 ## 🪶 罗马家乡新闻
 
-- [Great Sex, Tax Dodging and Ghosting: Timeless Rules From Ancient Rome - Haaretz](https://news.google.com/rss/articles/CBMigAJBVV95cUxQX3pQVUJ4X3JObEZMUkp1bHdTMGwyWWVyU25tVHBZUDkzbXdfc21XU3VDSWtXV3dpSFM5WFRfMFRLcWo3RE5DQlZDLTROdndFY0oxSk1ER3JYS2ZDZklTOUZkdUZOM2VHcFphanRvTlJ5VE5hLWJWaFR0NnpLOGdoeEp0RjJPMnI2YnVkUUtFYzhQWllrZExHbEp3eW5adnQ1bGxDMmlpbUMtbnBoa2VsNEE2TVpNM0tORzF6THJLQ1BqNk9WMVllM2t1U21SZ2hZZzVBMTlpdzAyZ1k1X3RJRkViWUsxbDY2d183X2xsQVYzY0ZYeVdxNWVFX2Q2c05q?oc=5)  
-  古罗马的性、逃税和“幽灵”文化提供了永恒的规则启示。
-
-- [La Gradiva: Marine Atlan’s prize-winning school trip to Pompeii, with a gay lead, opens in LA and the UK - Flicker Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcGVHRWk1SUtkYjUtN0dHSjR6ei16LU4xcUZYZ241THdUOEEzUFpra290S1drOEQ5Z3hpZ1h6Y0ZqT2RhYUJhSmoyTF8zRVEweDZvU0FTX2s3a2JXeWw5aWJPLUVueWZJakFTbllQZGlrVWVEV1RKSXpleW5GYmRtSlUzZXJTdw?oc=5)  
-  Marine Atlan以庞贝之旅为灵感的获奖作品《La Gradiva》在洛杉矶和英国上映，主角为同性恋角色。
-
-- [Sealed Pompeii Cesspit Yields 60 Gallons of Ancient Waste and Seven Glass Perfume Bottles - Ancient Origins](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTmwySkdXVkE3cTY0dld3eXZ4OU1EaVg5RlZSWXJCUjdkTFlhVFZKWDFUdFJiTEYxVHVfbC1DVVc0SzBxblhVdk5LeldjUXAtSXBUQy1UWVRKSWxuNHN0dDhrQXN6MmhuNVp3LUxKYkhLR2VNN29PSldrMm83R09wNzUzRWV5UEdaY3lQbEdQeUhGa28xdE1WZTlyVTZEbHNuQWVETHFRTHZZWS1GSkpYWHVwRmRldTItRWlVRUlnYTFja3paWDBUUXMzMW13STNBd2FvYjdkbzdINnVzWElMR1RhV21Lb3Y4NDFR?oc=5)  
-  庞贝古城一处密封的粪坑出土了60加仑古代废料和七个玻璃香水瓶。
+- *今日无大新闻，以下为头部刊物近况：*  
+- 《Sex, murder and madness: Why ‘I, Claudius’ remains the ultimate tale of ancient Rome》探讨了《我，克劳迪乌斯》为何仍是古罗马故事的经典之作。[链接](https://news.google.com/rss/articles/CBMiugFBVV95cUxPcTlubk56c0FPV1R3c2hZY196UXJJd2FfNHNmTWdsWGxqU0dSTmVNRnFESEZyZXN1YmoyZjJHY1dEdGx4azh6elpVNWpEY3JnRk1vbVZhVGt1aU5TMHVvNl9fZlg3VzQzcTk5emNHTTgyTjNNdUVXQmU2UFY3TmxoTjZHUWpCSXVEcmwxX05rYWJBT2ZtZUNseWJMd0RmdlBuUzEwMzZsTnQ4dVNrdjlOd3VkOHdzM3hseGc?oc=5)  
+- 《Pompeii: A Handbook for Young Archaeologists》是一本面向年轻考古学家的新书，由Pompei Online推出。[链接](https://news.google.com/rss/articles/CBMilgFBVV95cUxPOXVTOVl6TkJXNjBJQWFZY3NldmFDUGlRVXhCb1k1N3c3dHVCczFDeVV0akxwWDM2RVF5cDdyeUxyS1Nxd05ZMTNZZU9oeGIwUTRDbDBBLThpNmRrUUZEcVJKUnZ2VkxuX0xwVERWSERTdGlzYXA1d0NIX1J2VzBzaVhVYTZiX0JEX0dGZlR0RUdYYWdqaEE?oc=5)  
 
 ## 🪶 媒介研究动态
 
@@ -22,37 +16,27 @@
 
 ## 🪶 本职·鸟类与动物行为
 
-- [Winter Haven Commissioner Nathaniel J. Birdsong, Jr., City’s Longest-Serving Commissioner, Dies — Polk County - Daily Ridge](https://news.google.com/rss/articles/CBMikAFBVV95cUxNY1A0NzFaRzhiNG1xWFpZa3dfZllmR3hNcVVzek5tSTN6a1dMSUdONEY5a01kalE5Ri0zQlUzaXZ4Y194cHVyYmFIeDN4REdWQzRFSkZZRnpPbFlGN3gwX0R3LUhXaXdIc2lIVW9NMnhzTkwzdl9nUjN3MTZ2TF9MNGEzXy03NzlHUlAwd2F4Zm8?oc=5)  
-  温特黑文市任职时间最长的委员Nathaniel J. Birdsong Jr.去世。
+- EXAUDI举办了一场别具一格的季节性声乐展示活动。[链接](https://theedinburghreporter.co.uk/2026/12/review-exaudi-alternative-seasonal-vocal-showcase/)  
+- 印度在鸟类栖息地保护方面仍需实际行动。[链接](https://www.freepressjournal.in/analysis/bird-habitat-protection-india-needs-to-go-beyond-paying-lip-service)  
+- 观察行为可以将鸟类识别能力提升到新水平。[链接](https://www.bangordailynews.com/2026/12/26/outdoors/wildlife/maine-bangor-mall-bird-identification-joam40zk0w/)  
 
 ## 🌍 世界
 
-- [Finland accuses Russia of new airspace violation, days after shooting down suspected missile](https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss)  
-  芬兰指责俄罗斯再次侵犯领空，此前刚击落一枚疑似导弹。  
-- [US lawmakers increasingly warn Trump against taking military action in Cuba](https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss)  
-  美国议员越来越多地警告特朗普不要对古巴采取军事行动。  
-- [Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return](https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss)  
-  孟加拉国边境城镇的动荡加剧，正值谢赫·哈西娜计划回国之际。  
-- [Al Jazeera responds to Pakistan’s closure of its Islamabad bureau](https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss)  
-  半岛电视台回应巴基斯坦关闭其伊斯兰堡办事处一事。  
-- [UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list](https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list)  
-  联合国教科文组织将耶路撒冷标志性的芝麻面包ka'ak al-Quds列入世界遗产名录。  
-- [Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election](https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu)  
-  尼日利亚总统“T-Pain”寻求连任之际，经济困境加剧。
+- 爱沙尼亚外长Tsahkna称，普京正将欧洲“像煮青蛙一样加热”。[链接](https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss)  
+- 法国说唱歌手Tiakola在喀麦隆演出前，场馆发生踩踏事件，导致至少21人死亡。[链接](https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon)  
+- 哈尔科夫户外滑冰场安装了反无人机网。[链接](https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss)  
+- 黎巴嫩真主党指挥官在以色列空袭中丧生，葬礼正在举行。[链接](https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss)  
+- 历史悠久的巴黎BHV百货公司在经营170年后关闭。[链接](https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss)  
+- 以色列在黎巴嫩发动重大袭击，击毙真主党军事首领。[链接](https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon)  
 
 ## 🔬 科学
 
-今天没有。
+- 一种简单且少有人使用的方法可能有助于降低血压。[链接](https://www.sciencedaily.com/releases/2026/12/261221080327.htm)  
 
 ## 🧑‍💻 HN 精选
 
-- [[1319分/476评] Freenet 1.0](https://news.ycombinator.com/item?id=51052051)  
-  Freenet 1.0发布，引发社区热烈讨论。  
-- [[795分/680评] End of an Era](https://news.ycombinator.com/item?id=51054158)  
-  《End of an Era》一文探讨技术时代的终结，引发广泛关注。  
-- [[720分/222评] The Grug Brained Developer (2022)](https://news.ycombinator.com/item?id=51049398)  
-  《The Grug Brained Developer》再次被提及，探讨开发者心态。  
-- [[547分/802评] Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147)  
-  HN用户分享2026年阅读的科幻小说。  
-- [[411分/139评] Inference Cooperative](https://news.ycombinator.com/item?id=51050669)  
-  Inference Cooperative项目引起开发者兴趣，讨论其潜在应用。
+- 前沿AI技术以笔记本大小的开源模型形式出现，比预期晚了约11个月。[链接](https://news.ycombinator.com/item?id=51062875)  
+- 用非重叠的程序化花卉图案填充任意形状。[链接](https://news.ycombinator.com/item?id=51065904)  
+- 生物学的苦涩教训：计算能力并不总能取胜。[链接](https://news.ycombinator.com/item?id=51061657)  
+- SHA-512新碰撞攻击：37步和38步的实际碰撞已被实现。[链接](https://news.ycombinator.com/item?id=51072633)  
+- 一种设计用于去除放射性金属的药丸在首次人体试验中耐受良好。[链接](https://news.ycombinator.com/item?id=51055663)
