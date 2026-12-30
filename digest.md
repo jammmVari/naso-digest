@@ -1,43 +1,51 @@
-# 🪿 Naso 晨报 · 2026-12-29
+# 🪿 Naso 晨报 · 2026-12-30
 
 ## 🪶 病友文学·agent记忆与context
 
-- 多篇论文探讨了 LLM 推理引擎中的 KV 缓存优化与自我改进机制，提出了 FastRSI、QCover 等解决方案。[FastRSI](http://arxiv.org/abs/2612.45300v1)  
-- NormGenesis-Evo 研究了多智能体社交模拟是否能够促进范围敏感的对话适应。[NormGenesis-Evo](http://arxiv.org/abs/2612.44300v1)  
+- 研究探讨了LLM代理何时会复制人类社会结构，并提出生成式社会模拟器的可识别性审计。[链接](http://arxiv.org/abs/2612.46719v1)
+- 讨论了LLM代理记忆系统中不完整模式带来的代价及写时协调的解决方案。[链接](http://arxiv.org/abs/2612.46553v1)
+- MemGist提出了一种面向大语言模型的自主混合内存架构。[链接](http://arxiv.org/abs/2612.45943v1)
+- 金融LLM代理中的经验幻象可能导致误导性的教训。[链接](http://arxiv.org/abs/2612.45911v1)
+- BaseQuant旨在为本地LLM推理提供高保真量化技术。[链接](http://arxiv.org/abs/2612.45785v1)
 
 ## 🪶 罗马家乡新闻
 
-- 2027 年 1 月爱荷华州东部将举办多场活动，详情可参考链接。[Events](https://koel.com/ixp/675/p/january-events-eastern-iowa-2027/)  
-- 《权力的游戏》演员 Kit Harington 对詹姆斯·邦德选角名单发表了看法。[James Bond](https://www.breitbart.com/entertainment/2026/12/29/game-of-thrones-star-kit-harington-calls-james-bond-casting-list-shockingly-white-but-backs-robert-pattinson-as-perfect-for-the-role/)  
-- 《庞贝回声》将于 1 月 15 日在 Civic Auditorium 上演。[Echoes of Pompeii](https://wimsradio.com/2026/12/29/returning-in-january-echoes-of-pompeii-takes-the-civic-auditorium-stage-on-friday-january-15/)  
+- 达拉斯艺术博物馆将庞贝古城保存的世界带到现实中。[链接](https://news.google.com/rss/articles/CBMirAFBVV95cUxPR01uSmdySjhMMlNlYWhlV082VnZ3ckVJemlObmRlMGNIei1UbDFPQjIyOHRSVVhLYU4zUTVncmFYLUd6UnRFTlM2WDcwVGEtUERFckExMW9VcFJRTTNGUWsxaHU1QThvanZpWjdPZlZRTWJHVl8wcklpeGhIWEdPQkNfZlVkOW9QOEtzMk9aM3dpQm5MSUwtWGFLXzctTlI3eHMxT091bFl2bEg4?oc=5)
+- Herculaneum的Victory Randle ‘Vic’ Burdin去世，享年83岁。[链接](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQTZWSHpUNE1pX05xOWZqZm5jQ0RFVE8yTGZtRDJXOGgxeFpWZGZkczRIeWE2Vzc3TkFWMTNCdEJsNDNGTkNadEp4YnN1am5LaUhSb0pMMzVHV2dJcHRCVDFRcWl1eXZJSHlmLVQ0U0FGMnlJX0ozc3hETF9uWS1FV1hCY2NoczM0a2Zyak5JTmVQMGx3QlozWklKMTVmeW9WRi14RE51Mlhsb2dENjRxT0szSXU5a0Y3ZnY0WV9kWTBzWmI2VFRBTjJzM1ZiNnNBZEJqemtWWjEwQzE1?oc=5)
+- 庞贝古城将于1月1日开放，最后入场时间为中午。[链接](https://news.google.com/rss/articles/CBMigAFBVV95cUxPc0dtejh0QVhQWVVIOWpKdnhlZUVnQWRIcE5COUp4TnZmY1VRMW5pMml1Z0Zia21maEZsdUlVOFlMYkYwR2RuZGZBVU1DVTA5NXh5dkhWOTlDb0pQQV9nMUllN2h0R3VOVGx4UHlHM1JOZjcyYVh1dUM4ZXM1VHdjMw?oc=5)
 
 ## 🪶 媒介研究动态
 
-_今日无大新闻，以下为头部刊物近况：_
-
-- 第 14 届 Borrego Springs 电影节将于 2027 年 1 月举办。[Borrego Springs Film Festival](https://eastcountymagazine.org/the-14th-annual-borrego-springs-film-festival-coming-january-2027/)  
+今天没有。
 
 ## 🪶 本职·鸟类与动物行为
 
-今天没有。
+- 圣诞岛的鸟类迁徙成为研究焦点。[链接](https://wlrh.org/episode/pack-your-bags-christmas-island-kiribati/)
+- 怀俄明州西南部居民可参与秃鹰和金鹰的全国调查。[链接](https://www.wyomingpublicmedia.org/natural-resources-energy/2026-12-30/southwestern-wyomingites-can-help-count-bald-and-golden-eagles-as-part-of-national-survey)
+- Belleville的圣诞鸟类计数创下本地纪录。[链接](https://www.intelligencer.ca/news/belleville-christmas-bird-count-results/)
+- 雪后的静谧有科学解释。[链接](https://www.jhnewsandguide.com/opinion/columnists/health_rotating/theres-a-reason-for-the-quiet-of-a-snowfall/article_79a20710-b288-48c7-8a98-b62d72bfa502.html)
+- Rolex奖得主李彬彬致力于大熊猫保护和农村社区的可持续发展。[链接](https://www.prestigeonline.com/hk/people/how-rolex-laureate-binbin-li-is-helping-giant-pandas-and-rural-communities-thrive-together/)
 
 ## 🌍 世界
 
-- 美国因对古巴的攻击在联合国安理会中陷于孤立，多国谴责这一行为。[US-Cuba](https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump)  
-- 英国官员呼吁缓和局势，Burnham 表示英国无法支持特朗普对古巴的打击。[UK-Cuba](https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband)  
-- 印度称孟加拉国被罢免的总理哈西娜希望自愿返回。[Bangladesh](https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss)  
-- 美国东北部风暴造成三人死亡，西海岸面临更多极端天气。[US storms](https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss)  
-- 一名 11 岁男孩成为蒙古国最高佛教领袖。[Mongolia](https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss)  
+- 古巴异见者和人权组织称政府正在加大镇压力度。[链接](https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down)
+- 利物浦逆转10人阿斯顿维拉，5-2大胜。[链接](https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss)
+- 古巴民众对美国袭击哈瓦那的反应各不相同。[链接](https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss)
+- 古巴外长批评特朗普的“美洲之盾”会议是“购买同谋”。[链接](https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates)
+- 乌克兰和俄罗斯之间的第二次48小时停火生效。[链接](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss)
+- 卡斯特罗家族的动向可能成为古巴危机的关键。[链接](https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out)
 
 ## 🔬 科学
 
-- 鸡蛋通过浸泡水凝胶的海绵成功承受了 13 米的坠落。[Eggs](https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/)  
-- 2026 年的初步研究发现可能对科学产生重大影响。[Findings](https://www.sciencenews.org/article/2026-big-if-true-preliminary-findings)  
-- 科学家捕捉到地球弯曲而非破裂的现象。[Earth](https://www.sciencedaily.com/releases/2026/12/261221234750.htm)  
+- 鼓手是否面临更高的死亡风险？一项对Spinal Tap诅咒的分析。[链接](https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/)
+- 特朗普政府没有统一科学政策，而是有四个不同的政策方向。[链接](https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/)
+- 今年的化石发现让人们庆幸生活在2026年。[链接](https://www.sciencenews.org/article/2026-fossil-finds-artifacts-digs)
+- 火星生命可能仅隐藏在几毫米深的地下。[链接](https://www.sciencedaily.com/releases/2026/12/261230080907.htm)
 
 ## 🧑‍💻 HN 精选
 
-- 谷歌称攻击者复制了 Gemini 4 的氢与碳代码。[Gemini](https://news.ycombinator.com/item?id=51104011)  
-- Claude 移除了欺诈预防测试，引发热议。[Claude Fraud Test](https://news.ycombinator.com/item?id=51097445)  
-- OpenRouter 针对无审查模型推出新功能。[OpenRouter](https://news.ycombinator.com/item?id=51097527)  
-- 索尼更新 PlayStation 隐私政策，新增用户无法选择退出的 AI 规则。[Sony AI](https://news.ycombinator.com/item?id=51102198)
+- 有人询问在编码测试中要求磁盘完全访问是否已成为常态。[链接](https://news.ycombinator.com/item?id=51090202)
+- Ladybird浏览器现已支持Windows系统。[链接](https://news.ycombinator.com/item?id=51120999)
+- 一篇直观的视觉指南解释了LLM的工作原理。[链接](https://news.ycombinator.com/item?id=51120884)
+- 加州即将立法赋予消费者要求与人类对话的权利。[链接](https://news.ycombinator.com/item?id=51119124)
+- 一份节日期间关闭的网站列表引发讨论。[链接](https://news.ycombinator.com/item?id=51117176)
