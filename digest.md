@@ -1,18 +1,18 @@
-# 🪿 Naso 晨报 · 2026-12-30
+# 🪿 Naso 晨报 · 2026-12-31
 
 ## 🪶 病友文学·agent记忆与context
 
-- 研究探讨了LLM代理何时会复制人类社会结构，并提出生成式社会模拟器的可识别性审计。[链接](http://arxiv.org/abs/2612.46719v1)
-- 讨论了LLM代理记忆系统中不完整模式带来的代价及写时协调的解决方案。[链接](http://arxiv.org/abs/2612.46553v1)
-- MemGist提出了一种面向大语言模型的自主混合内存架构。[链接](http://arxiv.org/abs/2612.45943v1)
-- 金融LLM代理中的经验幻象可能导致误导性的教训。[链接](http://arxiv.org/abs/2612.45911v1)
-- BaseQuant旨在为本地LLM推理提供高保真量化技术。[链接](http://arxiv.org/abs/2612.45785v1)
+- [Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts](http://arxiv.org/abs/2612.48925v1) 探讨了如何在线保留语义信息以优化长程LLM上下文管理。  
+- [EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses](http://arxiv.org/abs/2612.48915v1) 提出了一种基于证据的自我改进LLM代理记忆框架EviMap。  
+- [MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark](http://arxiv.org/abs/2612.48363v1) 推出了一个多场景智能座舱代理推理基准测试。  
+- [What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET](http://arxiv.org/abs/2612.48281v1) 研究了LLM代理如何通过选择性经验传递机制FLEET从同伴中学习。  
+- [LGMem: Lightweight Graph Memory for Long-Term Conversational Agents](http://arxiv.org/abs/2612.48131v1) 提出了一种轻量级图记忆机制，适用于长期对话代理。  
 
 ## 🪶 罗马家乡新闻
 
-- 达拉斯艺术博物馆将庞贝古城保存的世界带到现实中。[链接](https://news.google.com/rss/articles/CBMirAFBVV95cUxPR01uSmdySjhMMlNlYWhlV082VnZ3ckVJemlObmRlMGNIei1UbDFPQjIyOHRSVVhLYU4zUTVncmFYLUd6UnRFTlM2WDcwVGEtUERFckExMW9VcFJRTTNGUWsxaHU1QThvanZpWjdPZlZRTWJHVl8wcklpeGhIWEdPQkNfZlVkOW9QOEtzMk9aM3dpQm5MSUwtWGFLXzctTlI3eHMxT091bFl2bEg4?oc=5)
-- Herculaneum的Victory Randle ‘Vic’ Burdin去世，享年83岁。[链接](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQTZWSHpUNE1pX05xOWZqZm5jQ0RFVE8yTGZtRDJXOGgxeFpWZGZkczRIeWE2Vzc3TkFWMTNCdEJsNDNGTkNadEp4YnN1am5LaUhSb0pMMzVHV2dJcHRCVDFRcWl1eXZJSHlmLVQ0U0FGMnlJX0ozc3hETF9uWS1FV1hCY2NoczM0a2Zyak5JTmVQMGx3QlozWklKMTVmeW9WRi14RE51Mlhsb2dENjRxT0szSXU5a0Y3ZnY0WV9kWTBzWmI2VFRBTjJzM1ZiNnNBZEJqemtWWjEwQzE1?oc=5)
-- 庞贝古城将于1月1日开放，最后入场时间为中午。[链接](https://news.google.com/rss/articles/CBMigAFBVV95cUxPc0dtejh0QVhQWVVIOWpKdnhlZUVnQWRIcE5COUp4TnZmY1VRMW5pMml1Z0Zia21maEZsdUlVOFlMYkYwR2RuZGZBVU1DVTA5NXh5dkhWOTlDb0pQQV9nMUllN2h0R3VOVGx4UHlHM1JOZjcyYVh1dUM4ZXM1VHdjMw?oc=5)
+- [The Word Square Scratched on a Pompeii Column - Buttondown](https://news.google.com/rss/articles/CBMijAFBVV95cUxPVGVKelhKQXdMQjVvRjhPelMwcExKaV9UYWxJNmJxUDl5OUNHWGJIdGpnRnlrbUQxWDVHalNKRnQ1bzNyVG5aVE85YVF1eHpzZXdPZUtuRXF4b3ZzV0xDTndZekZ5ZzVDS0VQUzVaVldTWjd3MkFVdUxZZ3IzTkltSm9DSm5zMGpWQTUyNQ?oc=5) 庞贝古城的一根柱子上发现了一个刻字方块，引发考古学界关注。  
+- [Assassin's Creed Mars Reportedly Follows Aya into Ancient Rome - NoobFeed](https://news.google.com/rss/articles/CBMidkFVX3lxTE55ZW9NMW5ucHlJMVc5bkJ5UjA2d20zaEFlaExELXJCbGpHTXVmd2dLY1ZFcG10RDl0MDhQMm8zWW1VVXFVV0JSS2k5czBybDhDd1hqUVVaSnZ5UTBhb0lZWFlNcWNIWVpCWE5zbWdvVDNWem0wbnc?oc=5) 据报道，《刺客信条：火星》将延续Aya的故事线，背景设定在古罗马。  
+- [Shaun Pierce Showcases Razor-Sharp Lyricism on “Pompeii” - Ratings Game Music](https://news.google.com/rss/articles/CBMid0FVX3lxTE11dlNIalhLblJnRHpLVHgxaU52SWt6N3A3QkhPdnozT2pQZVhYak5JUTFfLUQyc3MyYmZKV2JSVU40OUZIR2JraFBvX19aSVY3cFdHN1dRa0cwVzMyLW8wWXU1VVRQVjVhSWk1alZndjVYVXdSVjVn?oc=5) Shaun Pierce在新歌《庞贝》中展现了犀利的歌词创作能力。  
 
 ## 🪶 媒介研究动态
 
@@ -20,32 +20,28 @@
 
 ## 🪶 本职·鸟类与动物行为
 
-- 圣诞岛的鸟类迁徙成为研究焦点。[链接](https://wlrh.org/episode/pack-your-bags-christmas-island-kiribati/)
-- 怀俄明州西南部居民可参与秃鹰和金鹰的全国调查。[链接](https://www.wyomingpublicmedia.org/natural-resources-energy/2026-12-30/southwestern-wyomingites-can-help-count-bald-and-golden-eagles-as-part-of-national-survey)
-- Belleville的圣诞鸟类计数创下本地纪录。[链接](https://www.intelligencer.ca/news/belleville-christmas-bird-count-results/)
-- 雪后的静谧有科学解释。[链接](https://www.jhnewsandguide.com/opinion/columnists/health_rotating/theres-a-reason-for-the-quiet-of-a-snowfall/article_79a20710-b288-48c7-8a98-b62d72bfa502.html)
-- Rolex奖得主李彬彬致力于大熊猫保护和农村社区的可持续发展。[链接](https://www.prestigeonline.com/hk/people/how-rolex-laureate-binbin-li-is-helping-giant-pandas-and-rural-communities-thrive-together/)
+- [Flags will fly at half staff for Winter Haven's Nathaniel Birdsong - Lakeland Ledger](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWXZfZ3BCSmJPZ1lXRGNzQWlyNW5Za3J6Nmk4Vk0zRVlIdm4tejNudUtYaGg4b1A5WnhYNnFZODB5UlBZOGZkUkU2bjJHYjQyZkszVzlQVUZabEZhdHY1RkwtbGZwY0VMUnk1SU1YcGZZVnhoUXFhdm5BeFlPaFQxSHUwUGJBSmxqSUtLZDlzNUtFTUVBeGRka1dza0tqNlhIclltYlJyMEQtWG1PdGd5X0ZGZTA2TzJuUUxpa1NYcjVmV3hwaGdTSXBkeFU?oc=5) Winter Haven的Nathaniel Birdsong去世，当地降半旗致哀。  
+- [Birdsong Estates house joins $1 million-plus sales club - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbEpVLV9URjhEWm9ScTNNQ2NmaFUxeDZ2aVg5bjkwZTFkVnFhTWhjZnZ5dEpBYlMwVjgwVUVmWGFCTWdCQUpaUkNic3NLN0tIaElDeUJpcmZ5SzU4aHhuMzUwN2IzS09Cc2FGYlVNUktYR0JCQzBxOUZlVER3WGJrTkFkZVE1MkFwSXVPRFBsYjBod29VUWRGY1BDdzBxdDN4alVXYmdHVUhiRkp5WXRjQnZR?oc=5) Birdsong Estates的一处房产以超过100万美元的价格售出。  
+- [Dedicated to birds - Times-Standard](https://news.google.com/rss/articles/CBMibkFVX3lxTE5aLVlvNXJlY090bThPeDZZSURVUk1jckMzVHZ1dmY1NmNsMmhON3lfY3JQcGlubHNPVDF2Mk1qYnNJUWpCSWVoZjV3QkRISG96MVQtV1F4VWJhUjVMcFVIN2FlZndFdTdkcjhXS293?oc=5) Times-Standard发表了一篇关于鸟类保护的文章，呼吁公众关注。  
 
 ## 🌍 世界
 
-- 古巴异见者和人权组织称政府正在加大镇压力度。[链接](https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down)
-- 利物浦逆转10人阿斯顿维拉，5-2大胜。[链接](https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss)
-- 古巴民众对美国袭击哈瓦那的反应各不相同。[链接](https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss)
-- 古巴外长批评特朗普的“美洲之盾”会议是“购买同谋”。[链接](https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates)
-- 乌克兰和俄罗斯之间的第二次48小时停火生效。[链接](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss)
-- 卡斯特罗家族的动向可能成为古巴危机的关键。[链接](https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out)
+- [Cuban authorities release dissident arrested shortly after US attack on Havana base](https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua) 古巴当局释放了在美国袭击哈瓦那基地后不久被捕的异见人士Manuel Cuesta Morua。  
+- [Trump signs law targeting Chinese vehicle technology over US security fears](https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss) 特朗普签署了一项针对中国汽车技术的法律，美国担忧其安全风险。  
+- [Cuba deploys military vehicle in Havana after US strike](https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss) 在美国袭击后，古巴在哈瓦那部署了军用车辆。  
+- [At least 31 dead and dozens missing after avalanche buries Kashmir village](https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss) 克什米尔地区发生雪崩，至少31人死亡，数十人失踪。  
+- [In Greece, efforts grow to revive the craft of traditional wooden boat-building](https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing) 希腊正努力复兴传统木船制造工艺。  
+- [Actor sues over Grand Theft Auto 6 character's resemblance to him](https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss) 一名演员因《侠盗猎车手6》角色与其外貌相似提起诉讼。  
 
 ## 🔬 科学
 
-- 鼓手是否面临更高的死亡风险？一项对Spinal Tap诅咒的分析。[链接](https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/)
-- 特朗普政府没有统一科学政策，而是有四个不同的政策方向。[链接](https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/)
-- 今年的化石发现让人们庆幸生活在2026年。[链接](https://www.sciencenews.org/article/2026-fossil-finds-artifacts-digs)
-- 火星生命可能仅隐藏在几毫米深的地下。[链接](https://www.sciencedaily.com/releases/2026/12/261230080907.htm)
+- [Amazon's “indigenous breads,” thought to be a fungus, were actually bread](https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/) 亚马逊地区的“土著面包”曾被误认为是真菌，实际上是面包。  
+- [Bizarre crocodiles ruled Australia for 50 million years. What happened to them?](https://www.sciencedaily.com/releases/2026/12/261222065132.htm) 研究了统治澳大利亚5000万年的奇异鳄鱼的消失原因。  
 
 ## 🧑‍💻 HN 精选
 
-- 有人询问在编码测试中要求磁盘完全访问是否已成为常态。[链接](https://news.ycombinator.com/item?id=51090202)
-- Ladybird浏览器现已支持Windows系统。[链接](https://news.ycombinator.com/item?id=51120999)
-- 一篇直观的视觉指南解释了LLM的工作原理。[链接](https://news.ycombinator.com/item?id=51120884)
-- 加州即将立法赋予消费者要求与人类对话的权利。[链接](https://news.ycombinator.com/item?id=51119124)
-- 一份节日期间关闭的网站列表引发讨论。[链接](https://news.ycombinator.com/item?id=51117176)
+- [[1257分/418评] Claude Sift Beacon Evidence](https://news.ycombinator.com/item?id=51130170) 讨论了Claude Sift Beacon证据的使用场景和技术细节。  
+- [[940分/346评] ChatGPT Desktop uploads local code with training and analytics off](https://news.ycombinator.com/item?id=51133672) ChatGPT桌面版被指在关闭训练和分析功能时仍上传本地代码。  
+- [[687分/428评] Cryptographic Algorithm Transitions](https://news.ycombinator.com/item?id=51125724) 探讨了密码学算法转换的技术挑战和实现路径。  
+- [[534分/198评] Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763) HN社区互祝新年快乐。  
+- [[438分/449评] Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate](https://news.ycombinator.com/item?id=51130327) 斯里兰卡一所机构被指训练数百人利用AI生成仇恨言论涌入英国。
